@@ -1,0 +1,101 @@
+
+> @dfet/runtime@0.1.0 test
+> vitest run
+
+
+ RUN  v4.1.12 <candidate>/packages/runtime
+
+ ✓ src/__tests__/share-link.test.ts (8 tests) 11ms
+ ✓ src/__tests__/proxy-discovery.test.ts (8 tests) 38ms
+ ✓ src/__tests__/oprf-client.test.ts (8 tests) 19ms
+ ✓ src/__tests__/protocol-message.test.ts (6 tests) 103ms
+ ✓ src/__tests__/deployment-defaults.test.ts (2 tests) 5ms
+ ✓ src/__tests__/download-service.test.ts (6 tests) 852ms
+     ✓ 2.5MB → 3 块：分块计算/范围请求/按序拼装/进度字段与单调性  582ms
+ ✓ src/__tests__/p2p-client-close.test.ts (1 test) 2ms
+ ✓ src/__tests__/upload-pipeline.test.ts (5 tests) 1356ms
+     ✓ encryptAndUploadPipeline：分块数量/序列化/顺序/COMPLETE_UPLOAD 参数/进度单调  549ms
+     ✓ 未登录（getAuthToken 返回 null）直接报错  804ms
+ ✓ src/__tests__/p2p-client-download.test.ts (12 tests) 1758ms
+     ✓ 2.5MB 默认 1MB 分块：3 帧范围请求、进度累计字节、拼装保真  456ms
+     ✓ 单块失败重试一次后成功，结果仍保真  1293ms
+ ✓ src/__tests__/p2p-client-pool.test.ts (7 tests) 15084ms
+     ✓ 单块失败重试：槽位死亡后重建新流，最终成功  1001ms
+     ✓ 重试耗尽仍失败 → 整体抛错（4 次尝试，退避 1s/2s/4s）  7007ms
+     ✓ 未缓存 AUTH 凭据 → 明确报错（不静默 dial）  7005ms
+
+ Test Files  10 passed (10)
+      Tests  63 passed (63)
+   Start at  20:17:46
+   Duration  16.33s (transform 558ms, setup 0ms, import 4.19s, tests 19.23s, environment 1ms)
+
+stderr | src/__tests__/oprf-client.test.ts > oprf-client > 错误路径：success:false → 抛错
+[ERROR] 密钥协商请求失败: Error: Momo 核对身份失败: token 已过期
+    at OPRFClient.requestEvaluation (<candidate>/packages/runtime/src/oprf-client.ts:239:15)
+    at <candidate>/packages/runtime/src/__tests__/oprf-client.test.ts:247:5
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | src/__tests__/oprf-client.test.ts > oprf-client > 错误路径：HTTP 非 200 → 抛错；缺少 result → 抛错
+[ERROR] 密钥协商请求失败: Error: 代理服务器响应错误: 500 Internal Server Error
+    at OPRFClient.requestEvaluation (<candidate>/packages/runtime/src/oprf-client.ts:233:15)
+
+stderr | src/__tests__/oprf-client.test.ts > oprf-client > 错误路径：HTTP 非 200 → 抛错；缺少 result → 抛错
+[ERROR] 密钥协商请求失败: Error: 没有收到 Momo 的回应，请刷新后再试。
+    at OPRFClient.requestEvaluation (<candidate>/packages/runtime/src/oprf-client.ts:243:15)
+    at <candidate>/packages/runtime/src/__tests__/oprf-client.test.ts:270:5
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | src/__tests__/upload-pipeline.test.ts > upload-pipeline > 未登录（getAuthToken 返回 null）直接报错
+[WARN] 小文件上传失败，尝试重置 P2P 连接后重试一次: Error: 未登录
+    at UploadPipeline.uploadEncryptedContentInternal (<candidate>/packages/runtime/src/upload-pipeline.ts:264:27)
+    at UploadPipeline.uploadEncryptedContent (<candidate>/packages/runtime/src/upload-pipeline.ts:237:25)
+    at <candidate>/packages/runtime/src/__tests__/upload-pipeline.test.ts:208:16
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20
+    at new Promise (<anonymous>)
+
+stderr | src/__tests__/download-service.test.ts > DownloadService 纯 P2P：resolveTarget 为 null > downloadContentStreaming / getContentInfo / downloadFile 全部直接报错，不降级、不发任何 P2P 请求
+[ERROR] 获取文件信息失败: 未配置传输目标：请先通过 resolveTarget 提供 Owner 的 P2P 地址。
+
+stderr | src/__tests__/download-service.test.ts > DownloadService 纯 P2P：resolveTarget 为 null > downloadContentStreaming / getContentInfo / downloadFile 全部直接报错，不降级、不发任何 P2P 请求
+[ERROR] 获取文件信息失败: 未配置传输目标：请先通过 resolveTarget 提供 Owner 的 P2P 地址。
+
+stderr | src/__tests__/p2p-client-download.test.ts > p2p-client 下载操作帧构造 > verifyCreator：VERIFY_CREATOR 帧（body shareToken/userId），返回 body；失败吞掉返回 isCreator:false 并关流
+[ERROR] 验证创建者失败: Error: stream reset
+    at <candidate>/packages/runtime/src/__tests__/p2p-client-download.test.ts:139:44
+    at processTicksAndRejections (node:internal/process/task_queues:104:5)
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+
+stderr | src/__tests__/p2p-client-download.test.ts > p2p-client 下载操作帧构造 > getBlock 非 OK 响应：抛 Error-Message 并关流
+[WARN] 获取数据块失败: block not found. 重置连接.
+
+stderr | src/__tests__/p2p-client-download.test.ts > performAuth 与凭据缓存 > 无流时先 dialProtocol 再 AUTH；AUTH 失败抛错并关流
+[ERROR] 认证失败: Auth failed: token expired
+
+stderr | src/__tests__/upload-pipeline.test.ts > upload-pipeline > 未配置目标（resolveTarget 返回 null）直接报错，不走任何降级
+[WARN] 小文件上传失败，尝试重置 P2P 连接后重试一次: Error: 未配置传输目标：请先通过 resolveTarget 提供 Owner 的 P2P 地址。
+    at UploadPipeline.ensureP2PConnection (<candidate>/packages/runtime/src/upload-pipeline.ts:191:13)
+    at UploadPipeline.uploadEncryptedContentInternal (<candidate>/packages/runtime/src/upload-pipeline.ts:268:36)
+    at UploadPipeline.uploadEncryptedContent (<candidate>/packages/runtime/src/upload-pipeline.ts:237:25)
+    at <candidate>/packages/runtime/src/__tests__/upload-pipeline.test.ts:224:16
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:302:11
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:26
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2326:20
+    at new Promise (<anonymous>)
+    at runWithCancel (file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2323:10)
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:2305:20
+
+stderr | src/__tests__/upload-pipeline.test.ts > upload-pipeline > 首块失败自愈重试一次后成功
+[WARN] 第 0 块传输上传失败: Error: stream reset by remote
+    at Object.<anonymous> (<candidate>/packages/runtime/src/__tests__/upload-pipeline.test.ts:238:15)
+    at Object.Mock [as uploadChunk] (file://<candidate>/node_modules/@vitest/spy/dist/index.js:332:34)
+    at UploadPipeline.uploadChunkInternal (<candidate>/packages/runtime/src/upload-pipeline.ts:356:45)
+    at UploadPipeline.uploadEncryptedContentInternal (<candidate>/packages/runtime/src/upload-pipeline.ts:287:18)
+    at UploadPipeline.uploadEncryptedContent (<candidate>/packages/runtime/src/upload-pipeline.ts:237:14)
+    at <candidate>/packages/runtime/src/__tests__/upload-pipeline.test.ts:247:20
+    at file://<candidate>/node_modules/@vitest/runner/dist/chunk-artifact.js:1903:20
+

@@ -1,0 +1,14 @@
+
+> @dfet/core@0.1.0 test:node
+> jest --config jest.node.config.js --runInBand
+
+PASS src/__tests__/node-sodium.node.ts
+  Core Node sodium 入口
+    ✓ 不注入浏览器全局变量，使用本地 sodium 完成真实 XChaCha20-Poly1305 往返与篡改拒绝 (9 ms)
+    ✓ DEK 解封与 Ristretto255 OPRF 数学在 Node 路径执行 (4 ms)
+
+Test Suites: 1 passed, 1 total
+Tests:       2 passed, 2 total
+Snapshots:   0 total
+Time:        0.809 s, estimated 1 s
+Ran all test suites.

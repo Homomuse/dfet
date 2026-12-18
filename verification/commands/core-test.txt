@@ -1,0 +1,101 @@
+
+> @dfet/core@0.1.0 test
+> jest --runInBand
+
+PASS src/__tests__/file-xchacha20_v2.test.ts (30.862 s)
+  ● Console
+
+    console.warn
+      [WARN] DEK version (1) does not match format version (3).
+
+      178 |     // Basic check - compare against the already read formatVersion variable
+      179 |     if (dekVersion !== formatVersion) {
+    > 180 |         console.warn(`[WARN] DEK version (${dekVersion}) does not match format version (${formatVersion}).`);
+          |                 ^
+      181 |     }
+      182 |
+      183 |     // 读取DEK nonce (DEK Nonce)
+
+      at HomoEncHeader.deserializeHeader (src/header-xchacha20_v3.ts:180:17)
+      at HomoEncFile.decryptFile (src/file-xchacha20_v3.ts:365:44)
+      at decrypt (src/__tests__/file-xchacha20_v2.test.ts:177:5)
+      at Object.<anonymous> (src/__tests__/file-xchacha20_v2.test.ts:196:23)
+
+    console.warn
+      [WARN] DEK version (1) does not match format version (3).
+
+      178 |     // Basic check - compare against the already read formatVersion variable
+      179 |     if (dekVersion !== formatVersion) {
+    > 180 |         console.warn(`[WARN] DEK version (${dekVersion}) does not match format version (${formatVersion}).`);
+          |                 ^
+      181 |     }
+      182 |
+      183 |     // 读取DEK nonce (DEK Nonce)
+
+      at HomoEncHeader.deserializeHeader (src/header-xchacha20_v3.ts:180:17)
+      at HomoEncFile.decryptFile (src/file-xchacha20_v3.ts:365:44)
+      at decrypt (src/__tests__/file-xchacha20_v2.test.ts:177:5)
+      at Object.<anonymous> (src/__tests__/file-xchacha20_v2.test.ts:206:23)
+
+    console.warn
+      [WARN] DEK version (1) does not match format version (3).
+
+      178 |     // Basic check - compare against the already read formatVersion variable
+      179 |     if (dekVersion !== formatVersion) {
+    > 180 |         console.warn(`[WARN] DEK version (${dekVersion}) does not match format version (${formatVersion}).`);
+          |                 ^
+      181 |     }
+      182 |
+      183 |     // 读取DEK nonce (DEK Nonce)
+
+      at HomoEncHeader.deserializeHeader (src/header-xchacha20_v3.ts:180:17)
+      at HomoEncFile.decryptFile (src/file-xchacha20_v3.ts:365:44)
+      at Object.<anonymous> (src/__tests__/file-xchacha20_v2.test.ts:216:5)
+
+    console.warn
+      [WARN] DEK version (1) does not match format version (3).
+
+      178 |     // Basic check - compare against the already read formatVersion variable
+      179 |     if (dekVersion !== formatVersion) {
+    > 180 |         console.warn(`[WARN] DEK version (${dekVersion}) does not match format version (${formatVersion}).`);
+          |                 ^
+      181 |     }
+      182 |
+      183 |     // 读取DEK nonce (DEK Nonce)
+
+      at HomoEncHeader.deserializeHeader (src/header-xchacha20_v3.ts:180:17)
+      at HomoEncFile.decryptFile (src/file-xchacha20_v3.ts:365:44)
+      at Object.<anonymous> (src/__tests__/file-xchacha20_v2.test.ts:231:5)
+
+PASS src/__tests__/optional-browser-file-assets.test.ts
+PASS src/__tests__/asset-integrity.test.ts
+PASS src/__tests__/pq-sharekey-v3.test.ts
+PASS src/__tests__/scope-boundary.test.ts
+PASS src/__tests__/compat/golden-compat.test.ts
+  ● Console
+
+    console.warn
+      [WARN] DEK version (1) does not match format version (3).
+
+      178 |     // Basic check - compare against the already read formatVersion variable
+      179 |     if (dekVersion !== formatVersion) {
+    > 180 |         console.warn(`[WARN] DEK version (${dekVersion}) does not match format version (${formatVersion}).`);
+          |                 ^
+      181 |     }
+      182 |
+      183 |     // 读取DEK nonce (DEK Nonce)
+
+      at HomoEncHeader.deserializeHeader (src/header-xchacha20_v3.ts:180:17)
+      at Object.<anonymous> (src/__tests__/compat/golden-compat.test.ts:101:42)
+
+PASS src/__tests__/core-xchacha20_v2.test.ts
+PASS src/__tests__/blob-registry-xchacha20_v2.test.ts
+PASS src/__tests__/types-xchacha20_v1.test.ts
+PASS src/__tests__/optional-streamsaver-import-failure.test.ts
+PASS src/__tests__/buffer-pool-xchacha20_v2.test.ts
+
+Test Suites: 11 passed, 11 total
+Tests:       1 skipped, 85 passed, 86 total
+Snapshots:   0 total
+Time:        32.242 s
+Ran all test suites.

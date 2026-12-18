@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "command": "npm audit --omit=dev --json --registry=https://registry.npmjs.org/",
+  "startedAt": "2026-12-18T12:17:25.607Z",
+  "finishedAt": "2026-12-18T12:17:26.596Z",
+  "node": "v24.22.1",
+  "registry": "https://registry.npmjs.org/",
+  "userConfig": "/dev/null",
+  "scope": "production",
+  "exitCode": 0,
+  "auditAvailable": true,
+  "errorCategory": null,
+  "advisoriesPresent": false,
+  "vulnerabilities": {},
+  "metadata": {
+    "vulnerabilities": {
+      "info": 0,
+      "low": 0,
+      "moderate": 0,
+      "high": 0,
+      "critical": 0,
+      "total": 0
+    },
+    "dependencies": {
+      "prod": 585,
+      "dev": 311,
+      "optional": 66,
+      "peer": 6,
+      "peerOptional": 0,
+      "total": 910
+    }
+  }
+}

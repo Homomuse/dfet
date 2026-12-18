@@ -1,0 +1,16 @@
+
+> @dfet/runtime@0.1.0 build
+> vite build && tsc --emitDeclarationOnly && npm run build:headless
+
+vite v6.4.6 building for production...
+transforming...
+✓ 1389 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.es.js  2,348.59 kB │ gzip: 576.02 kB │ map: 7,601.16 kB
+dist/index.iife.js  1,562.86 kB │ gzip: 449.31 kB │ map: 7,313.09 kB
+✓ built in 2.25s
+
+> @dfet/runtime@0.1.0 build:headless
+> node scripts/build-headless.mjs
+

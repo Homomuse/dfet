@@ -1,0 +1,15 @@
+
+> @dfet/runtime@0.1.0 test:headless
+> vitest run --config vitest.headless.config.ts
+
+
+ RUN  v4.1.12 <candidate>/packages/runtime
+
+ ✓ src/__tests__/headless-capability.node.ts (11 tests) 4ms
+ ✓ src/__tests__/headless-open.node.ts (14 tests) 10ms
+
+ Test Files  2 passed (2)
+      Tests  25 passed (25)
+   Start at  20:18:03
+   Duration  598ms (transform 151ms, setup 0ms, import 1.06s, tests 14ms, environment 0ms)
+

@@ -1,0 +1,28 @@
+
+> @dfet/core@0.1.0 build
+> vite build && vite build --mode subpaths && tsc --emitDeclarationOnly
+
+vite v6.4.6 building for production...
+transforming...
+✓ 15 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.es.js  59.00 kB │ gzip: 15.43 kB │ map: 148.79 kB
+dist/index.iife.js  38.32 kB │ gzip: 11.21 kB │ map: 143.03 kB
+✓ built in 100ms
+vite v6.4.6 building for subpaths...
+transforming...
+✓ 41 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/libsodium-loader-node-B3vBS4_w.mjs   0.32 kB │ gzip:  0.24 kB │ map:   0.95 kB
+dist/node.es.js                           0.43 kB │ gzip:  0.28 kB │ map:   0.09 kB
+dist/homokey-CpbQrk7v.mjs                 1.38 kB │ gzip:  0.56 kB │ map:   6.96 kB
+dist/dek-xchacha20_v2-CDikRamI.mjs       24.48 kB │ gzip:  6.41 kB │ map:  60.83 kB
+dist/experimental.es.js                  46.13 kB │ gzip: 14.30 kB │ map: 204.73 kB
+dist/browser-file.es.js                  52.83 kB │ gzip: 14.16 kB │ map: 152.81 kB
+✓ built in 153ms
+Entry module "src/index.ts" is using named and default exports together. Consumers of your bundle will have to use `DfetCore.default` to access the default export, which may not be what you want. Use `output.exports: "named"` to disable this warning.
+[plugin vite:reporter] 
+(!) <candidate>/packages/core/src/asset-integrity.js is dynamically imported by <candidate>/packages/core/src/stream-writer.ts but also statically imported by <candidate>/packages/core/src/worker-manager-xchacha20_v3.ts, dynamic import will not move module into another chunk.
+

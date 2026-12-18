@@ -1,0 +1,14 @@
+{
+  "name": "dfet-l0-candidate",
+  "version": "0.0.0",
+  "private": true,
+  "description": "DRAFT independent L0 verification workspace; not a published package",
+  "workspaces": [
+    "packages/core",
+    "packages/runtime"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "npm": ">=9.0.0"
+  }
+}

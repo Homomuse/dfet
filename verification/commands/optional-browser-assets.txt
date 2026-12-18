@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 1,
+  "passed": true,
+  "failure": null,
+  "scenarios": [
+    {
+      "scenario": "success",
+      "result": {
+        "success": true,
+        "librarySha256": "a110f78e0b092481dc372901c4d57ae50681d773bc9d55e62356f9a22f17e24b"
+      },
+      "serviceWorkerRegistrations": 1,
+      "downloadSHA256": "b3cc0475bb78a5026098858e9889acf666d31062d513d303314eca31d36e72f2",
+      "expectedSHA256": "b3cc0475bb78a5026098858e9889acf666d31062d513d303314eca31d36e72f2",
+      "librarySHA256": "a110f78e0b092481dc372901c4d57ae50681d773bc9d55e62356f9a22f17e24b",
+      "passed": true
+    },
+    {
+      "scenario": "missing-mitm",
+      "result": {
+        "success": false,
+        "message": "创建Web写入流失败: synthetic.txt",
+        "cause": "运行资产下载失败: HTTP 404"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    },
+    {
+      "scenario": "tampered-mitm",
+      "result": {
+        "success": false,
+        "message": "创建Web写入流失败: synthetic.txt",
+        "cause": "运行资产 SHA-256 不匹配，已拒绝执行"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    },
+    {
+      "scenario": "tampered-sw",
+      "result": {
+        "success": false,
+        "message": "创建Web写入流失败: synthetic.txt",
+        "cause": "运行资产 SHA-256 不匹配，已拒绝执行"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    },
+    {
+      "scenario": "offline-mitm",
+      "result": {
+        "success": false,
+        "message": "创建Web写入流失败: synthetic.txt",
+        "cause": "Failed to fetch"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    },
+    {
+      "scenario": "cross-origin",
+      "result": {
+        "success": false,
+        "message": "禁止加载跨源运行资产: http://127.0.0.1:60638",
+        "cause": "禁止加载跨源运行资产: http://127.0.0.1:60638"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    },
+    {
+      "scenario": "missing-streamsaver",
+      "result": {
+        "success": false,
+        "message": "OPTIONAL browser-file 的 streamsaver 加载失败",
+        "cause": "Failed to fetch dynamically imported module: http://localhost:60652/missing-streamsaver.js"
+      },
+      "serviceWorkerRegistrations": 0,
+      "downloadSHA256": null,
+      "passed": true
+    }
+  ],
+  "externalResponses": [],
+  "unexpectedExternalRequests": [],
+  "externalRequests": [
+    "http://localhost:60563/localhost:60563/086296/synthetic.txt",
+    "http://localhost:60583/web-stream-writer.mjs",
+    "http://localhost:60583/mitm.html",
+    "http://localhost:60583/sw.js",
+    "http://localhost:60583/favicon.ico",
+    "http://localhost:60597/web-stream-writer.mjs",
+    "http://localhost:60597/mitm.html",
+    "http://localhost:60597/sw.js",
+    "http://localhost:60597/favicon.ico",
+    "http://localhost:60612/web-stream-writer.mjs",
+    "http://localhost:60612/mitm.html",
+    "http://localhost:60612/sw.js",
+    "http://localhost:60612/favicon.ico",
+    "http://localhost:60624/favicon.ico",
+    "http://localhost:60638/web-stream-writer.mjs",
+    "http://localhost:60638/favicon.ico",
+    "http://localhost:60652/web-stream-writer.mjs",
+    "http://localhost:60652/missing-streamsaver.js",
+    "http://localhost:60652/favicon.ico"
+  ],
+  "workRoot": "/var/folders/c0/q9cvztd952s6s_302bxy9ptw0000gn/T/dfet-eng03-browser-ZQsCJq",
+  "workRootRemoved": true
+}

@@ -1,0 +1,15 @@
+{
+  "scope": "full",
+  "exitCode": 1,
+  "auditAvailable": true,
+  "advisoriesPresent": true,
+  "errorCategory": null,
+  "metadata": {
+    "info": 0,
+    "low": 0,
+    "moderate": 19,
+    "high": 0,
+    "critical": 0,
+    "total": 19
+  }
+}

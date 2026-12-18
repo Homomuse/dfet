@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "scope": "Current full-workspace audit findings only; changes to the lockfile or advisory set require a new review.",
+  "dispositions": [
+    {
+      "advisoryId": "GHSA-c6wh-w8c3-cv3g",
+      "advisoryUrl": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+      "package": "glob",
+      "version": "7.2.3",
+      "severity": "moderate",
+      "dependencyScope": "development transitive through Jest and test-exclude; absent from the production-only audit",
+      "productionReachable": false,
+      "developmentReachability": "Conditionally reachable when an absolute ignore path contains braces in its root and glob is called with absolute:true. Plain-root control excludes the synthetic skip file; the brace-root case returns it. Relative globstar ignore excludes it in both cases.",
+      "fixedVersion": "14.0.6",
+      "decision": "RETAIN_DEV_RESIDUAL",
+      "rationale": "No production dependency reaches this package. The current Jest 29 toolchain declares glob ^7.1.3; forcing glob 14.0.6 across that contract would be an unrelated major override, not a compatible security patch. No npm audit fix, force flag, advisory suppression, or scan-level change is used.",
+      "mitigation": "Do not use glob absolute ignore rules for access control or secret exclusion. The public exporter uses its own explicit allowlist and does not depend on glob. Re-evaluate a compatible Jest/glob upgrade separately.",
+      "evidenceCommand": "node packages/runtime/scripts/dependency-audit-glob7.cjs",
+      "affectedPackages": [
+        "@jest/core",
+        "@jest/expect",
+        "@jest/globals",
+        "@jest/reporters",
+        "@jest/transform",
+        "babel-jest",
+        "babel-plugin-istanbul",
+        "create-jest",
+        "glob",
+        "jest",
+        "jest-circus",
+        "jest-cli",
+        "jest-config",
+        "jest-resolve-dependencies",
+        "jest-runner",
+        "jest-runtime",
+        "jest-snapshot",
+        "test-exclude",
+        "ts-jest"
+      ]
+    }
+  ]
+}

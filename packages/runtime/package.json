@@ -1,0 +1,68 @@
+{
+  "name": "@dfet/runtime",
+  "version": "0.1.0",
+  "description": "dFET reference runtime - P2P transport + upload pipeline + OPRF HTTP transport + share links (framework-agnostic)",
+  "private": false,
+  "license": "MIT",
+  "main": "dist/index.iife.js",
+  "module": "dist/index.es.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.es.js",
+      "default": "./dist/index.es.js"
+    },
+    "./headless": {
+      "types": "./dist/headless/index.d.ts",
+      "import": "./dist/headless.mjs",
+      "default": "./dist/headless.mjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "build": "vite build && tsc --emitDeclarationOnly && npm run build:headless",
+    "build:headless": "node scripts/build-headless.mjs",
+    "test": "vitest run",
+    "test:headless": "vitest run --config vitest.headless.config.ts",
+    "test:headless:e2e": "npm run build:headless && node dist/headless-cli.mjs",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "dfet",
+    "p2p",
+    "libp2p",
+    "oprf",
+    "homomuse"
+  ],
+  "dependencies": {
+    "@chainsafe/libp2p-noise": "^17.0.0",
+    "@chainsafe/libp2p-yamux": "^8.0.1",
+    "@dfet/core": "0.1.0",
+    "@libp2p/circuit-relay-v2": "^4.1.2",
+    "@libp2p/identify": "^4.0.9",
+    "@libp2p/interface": "^3.1.0",
+    "@libp2p/ping": "^3.0.9",
+    "@libp2p/utils": "^7.0.9",
+    "@libp2p/webrtc": "^6.0.10",
+    "@libp2p/websockets": "^10.1.2",
+    "@multiformats/multiaddr": "^13.0.1",
+    "helia": "^6.0.11",
+    "libp2p": "^3.1.2",
+    "uint8arrays": "^5.1.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "libsodium-wrappers-sumo": "^0.7.15",
+    "typescript": "~5.8.3",
+    "vite": "^6.4.4",
+    "vitest": "^4.1.12"
+  },
+  "files": [
+    "dist/"
+  ],
+  "engines": {
+    "node": ">=22.19.0",
+    "npm": ">=9.0.0"
+  }
+}

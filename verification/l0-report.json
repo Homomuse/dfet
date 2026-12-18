@@ -1,0 +1,1310 @@
+{
+  "schemaVersion": 1,
+  "task": "DFET_TASK_A_L0_EXPORT",
+  "verifierVersion": "1.0.0",
+  "generatedAt": "2026-12-18T12:18:17.869Z",
+  "startedAt": "2026-12-18T12:16:11.106Z",
+  "verificationDate": "2026-12-18",
+  "gateA": "NO-GO",
+  "status": "PASS",
+  "releaseReviewReady": true,
+  "releaseStatus": "PENDING",
+  "verifierExitCode": 0,
+  "failingRequiredIds": [],
+  "source": {
+    "commit": "83a54b295eb31e5f1ad248a8d752a513343f5c65",
+    "worktreeDirty": true,
+    "provenance": "worktree-dirty",
+    "status": {
+      "command": "git status --porcelain=v1 -z --untracked-files=all --no-renames",
+      "generatedCandidateExcluded": ".dfet-candidate",
+      "entryCount": 8296,
+      "trackedEntries": 142,
+      "untrackedEntries": 8154,
+      "statusSha256": "1cf466af35c9798c3b178d10998b9acc04d9d1087583cbb993c436205e9bf7ac",
+      "inputEntries": [
+        {
+          "path": "docs/DFET_PROTOCOL.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/ARCHITECTURE.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/asset-manifest.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/lib/sodium.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/licenses/libsodium-LICENSE.txt",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/licenses/streamsaver-LICENSE.txt",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/mitm.html",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/StreamSaver.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/sw.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/THIRD_PARTY_NOTICES.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/worker-body.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/worker.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/jest.config.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/jest.node.config.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/jest.setup.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/package.json",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/asset-integrity.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/blob-registry-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/buffer-pool-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/__mocks__/streamsaver.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/compat-helpers.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/fixtures/golden-vectors.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/golden-compat.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/core-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/file-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/node-sodium.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/optional-browser-file-assets.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/optional-streamsaver-import-failure.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/pq-sharekey-v3.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/scope-boundary.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/types-xchacha20_v1.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/asset-integrity.d.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/asset-integrity.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/blob-registry-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/browser-file.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/buffer-pool-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/core-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/dek-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/encrypted-chunk-codec.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/experimental.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/file-stream-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/file-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/header-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/hmac-stream-service-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/homokey.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/index.public.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader-node.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader.d.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/pq-sharekey-v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/service-v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/stream-writer.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/types-xchacha20_v1.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/types-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/worker-manager-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/worker-types-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/vite.config.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_runtime/dependency-audit-review.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/package.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/build-headless.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/dependency-audit-glob7.cjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/import-smoke.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/import-smoke.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/optional-browser-file-smoke.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/deployment-defaults.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/download-service.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-capability.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-fixture.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-open.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/oprf-client.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-close.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-download.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-pool.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/protocol-message.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/proxy-discovery.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/share-link.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/upload-pipeline.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/download-service.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/capability.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/cli.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/errors.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/headless-open.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/index.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/index.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/oprf-client.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/p2p-client.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/protocol-message.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/proxy-discovery.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/share-link.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/types.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/upload-pipeline.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/tsconfig.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vite.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vitest.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vitest.headless.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/candidate-root-marker.txt",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/CHANGELOG.md",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/LICENSE",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/README.md",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/root-package.json",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/runtime-build-headless.mjs",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/runtime-vitest.headless.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/SECURITY.md",
+          "status": "??"
+        }
+      ]
+    }
+  },
+  "payloadFileSetSha256": "cf1d9c15a473006c8310128a6dfbf4cb3dc3ac56dc160d453ba291b5bdc83482",
+  "environment": {
+    "node": "v24.22.1",
+    "npm": "11.12.1",
+    "platform": "darwin",
+    "release": "25.6.0",
+    "arch": "arm64",
+    "npmCache": "fresh temporary directory, removed after verification",
+    "updateFixtures": "0",
+    "nodePath": "empty",
+    "nodeOptions": "empty"
+  },
+  "engineWarnings": [],
+  "integrity": {
+    "status": "PASS",
+    "mismatches": []
+  },
+  "postIntegrity": {
+    "status": "PASS",
+    "mismatches": []
+  },
+  "commands": [
+    {
+      "id": "scan",
+      "command": "bash scripts/dfet/scan-l0.sh \"$DFET_CANDIDATE_DIR\"",
+      "cwd": "$HOMOMUSE_ROOT",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 163,
+      "timedOut": false,
+      "error": null,
+      "report": "verification/l0-scan.json",
+      "log": "verification/commands/scan.txt",
+      "logSha256": "2e84951214424a1132b81b1f81e58143fbd3076106d51f03e9bb49450f68b8a5"
+    },
+    {
+      "id": "install",
+      "command": "npm ci --no-audit --no-fund",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 34739,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/install.txt",
+      "logSha256": "44ac06f36a7b0ec56fff5ab5a62ecd3bfe8d0aaab5e75c6d1e1e38912cd8ad14"
+    },
+    {
+      "id": "core-build",
+      "command": "npm --prefix packages/core run build",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 2558,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/core-build.txt",
+      "logSha256": "814845a88cc05795498fd92e2937a0d8c290035e42bb9104d64b351a0417e537"
+    },
+    {
+      "id": "core-test",
+      "command": "npm --prefix packages/core test -- --runInBand",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 33101,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/core-test.txt",
+      "logSha256": "e38576e2687bacf6c50772cb8e1ce86c96c6d129126f8f121f09901a067ef8b2"
+    },
+    {
+      "id": "runtime-build",
+      "command": "npm --prefix packages/runtime run build",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 3917,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/runtime-build.txt",
+      "logSha256": "197ba733bc87b8921cf03a022541cfa75cb2ba47c71c9306ffdbbc5c4f720f5b"
+    },
+    {
+      "id": "audit-production",
+      "command": "npm audit --omit=dev --json --registry=https://registry.npmjs.org/",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 989,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "auditReport": "verification/audit-production.json",
+      "log": "verification/commands/audit-production.txt",
+      "logSha256": "6de9882a9badc9563882c64504f9a47b68b5ee76d1c7ef4c9009fd2b0464d40a"
+    },
+    {
+      "id": "audit-full",
+      "command": "npm audit --json --registry=https://registry.npmjs.org/",
+      "cwd": ".",
+      "status": "REVIEWED",
+      "exitCode": 1,
+      "durationMs": 17894,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "auditReport": "verification/audit-full.json",
+      "log": "verification/commands/audit-full.txt",
+      "logSha256": "a9fcc93750f62e57c579f5a75763524b8430f9a1f38c5422d7620ae8d1b5bf0d"
+    },
+    {
+      "id": "glob7-reachability",
+      "command": "node packages/runtime/scripts/dependency-audit-glob7.cjs",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 122,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/glob7-reachability.txt",
+      "logSha256": "f3e7c0ddb50932ead8e0ee418c84cc78e8deeed58b6d2111f51028d4795710d5"
+    },
+    {
+      "id": "core-node",
+      "command": "npm --prefix packages/core run test:node",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1409,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/core-node.txt",
+      "logSha256": "264cbd4cd2c5af9625fc2459bf482b72fdb1b765b35bc39db51e3059168ae412"
+    },
+    {
+      "id": "runtime-test",
+      "command": "npm --prefix packages/runtime test",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 16934,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/runtime-test.txt",
+      "logSha256": "22eadbd20b456ad218477a17e22abda838bccb61856237155d03bb4a095c782a"
+    },
+    {
+      "id": "runtime-headless",
+      "command": "npm --prefix packages/runtime run test:headless",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 1032,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/runtime-headless.txt",
+      "logSha256": "2f682a028e150228b8e5dd2d16e618d7c89576ca1a6c6a9b0a727aae9e01565f"
+    },
+    {
+      "id": "optional-browser-assets",
+      "command": "node packages/runtime/scripts/optional-browser-file-smoke.mjs",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 10862,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/optional-browser-assets.txt",
+      "logSha256": "8804c3577c2abf68ec5d29940c9ce53b1647943b3af6dc4dd00376dc22c213b3"
+    },
+    {
+      "id": "import-smoke",
+      "command": "node packages/runtime/scripts/import-smoke.mjs",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 555,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/import-smoke.txt",
+      "logSha256": "f3bbf96b347acc9ca88703fc771769935576ccce132968e2cd03727bac782af5"
+    },
+    {
+      "id": "type-smoke",
+      "command": "node_modules/.bin/tsc --noEmit --target ES2022 --module NodeNext --moduleResolution NodeNext --skipLibCheck packages/runtime/scripts/import-smoke.ts",
+      "cwd": ".",
+      "status": "PASS",
+      "exitCode": 0,
+      "durationMs": 461,
+      "timedOut": false,
+      "terminationSignal": null,
+      "error": null,
+      "log": "verification/commands/type-smoke.txt",
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "postVerificationScan": {
+    "status": "PASS",
+    "exitCode": 0,
+    "durationMs": 209,
+    "timedOut": false,
+    "error": null,
+    "report": "verification/l0-final-scan.json",
+    "log": "verification/commands/final-scan.txt",
+    "logSha256": "2e84951214424a1132b81b1f81e58143fbd3076106d51f03e9bb49450f68b8a5"
+  },
+  "packageContract": {
+    "status": "PASS",
+    "issues": [],
+    "licenseStatus": "Package license fields are MIT; LEGAL-01 is evaluated separately from structured evidence.",
+    "note": "Package exports, imports, types, and MIT fields passed; structured legal evidence is evaluated separately."
+  },
+  "dependencyChecks": {
+    "status": "PASS",
+    "mode": "Current online npm audit against the independently generated public-workspace lockfile, plus per-advisory reachability dispositions.",
+    "scopeEvidence": {
+      "production": {
+        "auditAvailable": true,
+        "exitCode": 0,
+        "errorCategory": null,
+        "advisories": {
+          "info": 0,
+          "low": 0,
+          "moderate": 0,
+          "high": 0,
+          "critical": 0,
+          "total": 0
+        },
+        "startedAt": "2026-12-18T12:17:25.607Z",
+        "finishedAt": "2026-12-18T12:17:26.596Z"
+      },
+      "full": {
+        "auditAvailable": true,
+        "exitCode": 1,
+        "errorCategory": null,
+        "advisories": {
+          "info": 0,
+          "low": 0,
+          "moderate": 19,
+          "high": 0,
+          "critical": 0,
+          "total": 19
+        },
+        "startedAt": "2026-12-18T12:17:26.597Z",
+        "finishedAt": "2026-12-18T12:17:44.490Z"
+      }
+    },
+    "remainingFindings": [
+      {
+        "name": "@jest/core",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "@jest/expect",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "@jest/globals",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "@jest/reporters",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "@jest/transform",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "babel-jest",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "ts-jest",
+          "version": "25.5.1",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "babel-plugin-istanbul",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "ts-jest",
+          "version": "25.5.1",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "create-jest",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "glob",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest",
+        "severity": "moderate",
+        "isDirect": true,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-circus",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-cli",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-config",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-resolve-dependencies",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": true
+      },
+      {
+        "name": "jest-runner",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-runtime",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "jest-snapshot",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "jest",
+          "version": "25.0.0",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "test-exclude",
+        "severity": "moderate",
+        "isDirect": false,
+        "fixAvailable": {
+          "name": "ts-jest",
+          "version": "25.5.1",
+          "isSemVerMajor": true
+        }
+      },
+      {
+        "name": "ts-jest",
+        "severity": "moderate",
+        "isDirect": true,
+        "fixAvailable": {
+          "name": "ts-jest",
+          "version": "25.5.1",
+          "isSemVerMajor": true
+        }
+      }
+    ],
+    "dispositions": [
+      {
+        "advisoryId": "GHSA-c6wh-w8c3-cv3g",
+        "advisoryUrl": "https://github.com/advisories/GHSA-c6wh-w8c3-cv3g",
+        "package": "glob",
+        "version": "7.2.3",
+        "severity": "moderate",
+        "dependencyScope": "development transitive through Jest and test-exclude; absent from the production-only audit",
+        "productionReachable": false,
+        "developmentReachability": "Conditionally reachable when an absolute ignore path contains braces in its root and glob is called with absolute:true. Plain-root control excludes the synthetic skip file; the brace-root case returns it. Relative globstar ignore excludes it in both cases.",
+        "fixedVersion": "14.0.6",
+        "decision": "RETAIN_DEV_RESIDUAL",
+        "rationale": "No production dependency reaches this package. The current Jest 29 toolchain declares glob ^7.1.3; forcing glob 14.0.6 across that contract would be an unrelated major override, not a compatible security patch. No npm audit fix, force flag, advisory suppression, or scan-level change is used.",
+        "mitigation": "Do not use glob absolute ignore rules for access control or secret exclusion. The public exporter uses its own explicit allowlist and does not depend on glob. Re-evaluate a compatible Jest/glob upgrade separately.",
+        "evidenceCommand": "node packages/runtime/scripts/dependency-audit-glob7.cjs",
+        "affectedPackages": [
+          "@jest/core",
+          "@jest/expect",
+          "@jest/globals",
+          "@jest/reporters",
+          "@jest/transform",
+          "babel-jest",
+          "babel-plugin-istanbul",
+          "create-jest",
+          "glob",
+          "jest",
+          "jest-circus",
+          "jest-cli",
+          "jest-config",
+          "jest-resolve-dependencies",
+          "jest-runner",
+          "jest-runtime",
+          "jest-snapshot",
+          "test-exclude",
+          "ts-jest"
+        ]
+      }
+    ],
+    "goScan": {
+      "status": "NOT-APPLICABLE",
+      "reason": "The public candidate contains no Go source or go.mod files."
+    },
+    "issues": [],
+    "knownVersionChecks": [
+      {
+        "id": "OPS-01",
+        "package": "@libp2p/kad-dht",
+        "version": "16.4.14",
+        "minimumFixedVersion": "16.2.6",
+        "status": "PASS"
+      },
+      {
+        "id": "OPS-01",
+        "package": "@libp2p/peer-store",
+        "version": "12.0.37",
+        "minimumFixedVersion": "12.0.24",
+        "status": "PASS"
+      }
+    ]
+  },
+  "blockers": [
+    {
+      "id": "SEC-01",
+      "severity": "P0",
+      "status": "PASS",
+      "next": "CSPRNG, source failure, V2 round-trip and legacy Headless evidence are required; scan absence alone is insufficient."
+    },
+    {
+      "id": "SEC-02",
+      "severity": "P0",
+      "status": "PASS",
+      "next": "Default sodium/Worker integrity, negative loading, OPTIONAL assets, and application tamper evidence are required."
+    },
+    {
+      "id": "SEC-03",
+      "severity": "P0",
+      "status": "NOT-APPLICABLE",
+      "next": "Private Proxy credential handling is an independent security process; candidate disclosure scans remain mandatory."
+    },
+    {
+      "id": "ENG-01",
+      "severity": "P0",
+      "status": "PASS",
+      "command": "core-test",
+      "next": "Current default Core suite must pass without filtering valid tests."
+    },
+    {
+      "id": "ENG-02",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "Package exports, types, no-alias imports and supported Node engines are required."
+    },
+    {
+      "id": "ENG-03",
+      "severity": "P0",
+      "status": "PASS",
+      "command": "optional-browser-assets",
+      "next": "OPTIONAL browser-file assets and real-browser positive/negative paths are required."
+    },
+    {
+      "id": "OPS-01",
+      "severity": "P0",
+      "status": "PASS",
+      "knownVersionChecks": [
+        {
+          "id": "OPS-01",
+          "package": "@libp2p/kad-dht",
+          "version": "16.4.14",
+          "minimumFixedVersion": "16.2.6",
+          "status": "PASS"
+        },
+        {
+          "id": "OPS-01",
+          "package": "@libp2p/peer-store",
+          "version": "12.0.37",
+          "minimumFixedVersion": "12.0.24",
+          "status": "PASS"
+        }
+      ],
+      "issues": [],
+      "next": "Current online production/full audits and all remaining advisory dispositions passed; actual audit exit codes and development residuals remain recorded."
+    },
+    {
+      "id": "LEGAL-01",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "Approved structured evidence must match the final MIT, NOTICE, public texts and fixture boundary."
+    },
+    {
+      "id": "DOC-01",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "WP6 review plus final snapshot hashes, links and current public behavior are required."
+    },
+    {
+      "id": "DOC-03",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "A2A extension-layer positioning and recipient plaintext boundaries must match the final snapshot."
+    },
+    {
+      "id": "REF-03",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "Proxy content confidentiality, metadata, authorization and availability boundaries must match the final snapshot."
+    },
+    {
+      "id": "DEPLOY-01",
+      "severity": "P0",
+      "status": "PASS",
+      "next": "Neutral defaults, deployment tests and actual application regression evidence are required."
+    },
+    {
+      "id": "REL-03-PREP",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "Repository, support policy and public activation responsibility must be approved; API verification is not claimed."
+    },
+    {
+      "id": "REL-03-ACTIVATE",
+      "severity": "P0",
+      "status": "NOT-APPLICABLE",
+      "next": "Owner must enable and test private vulnerability reporting after public visibility and before announcement."
+    },
+    {
+      "id": "GOV-02",
+      "severity": "P0",
+      "status": "PASS",
+      "issues": [],
+      "next": "Canonical, independent curated snapshots, no automatic sync, same-commit preview/approval/public and read-only collaboration are required."
+    },
+    {
+      "id": "DIST-01",
+      "severity": "P0(M4)",
+      "status": "PASS",
+      "next": "WP8 success, wrong-seed, ciphertext tamper and Owner-offline evidence; not an additional L0 Gate A requirement."
+    },
+    {
+      "id": "DIST-CLI-01",
+      "severity": "P0",
+      "status": "PASS",
+      "next": "The prescribed test:headless:e2e command must pass with a synthetic JSON fixture, 11 stages, circuit transport, and plaintext SHA-256 evidence."
+    },
+    {
+      "id": "REL-01",
+      "severity": "P0",
+      "status": "NOT-APPLICABLE",
+      "releaseStatus": "PENDING",
+      "next": "Clean-room acceptance and formal Gate A signing are subsequent work, not performed by WP8."
+    }
+  ],
+  "evidence": {
+    "human": {
+      "statuses": {
+        "LEGAL-01": "PASS",
+        "REL-03-PREP": "PASS",
+        "GOV-02": "PASS",
+        "DOC-01": "PASS",
+        "DOC-03": "PASS",
+        "REF-03": "PASS"
+      },
+      "issues": [],
+      "documents": [
+        {
+          "source": "docs/DFET_PROTOCOL.md",
+          "target": "specs/protocol.md",
+          "sha256": "91ee8f0b0d747fd5e649268264acbd2b7d25c38716b853905990f914d026f1bb",
+          "bytes": 22073,
+          "relativeLinkCount": 0
+        },
+        {
+          "source": "packages/dfet_core/ARCHITECTURE.md",
+          "target": "packages/core/ARCHITECTURE.md",
+          "sha256": "54833c61765d3f312e2379b407e7431361fd363df7a0e99068ec3d0b3815ae98",
+          "bytes": 24519,
+          "relativeLinkCount": 0
+        },
+        {
+          "source": "scripts/dfet/templates/README.md",
+          "target": "README.md",
+          "sha256": "d3cf3603bc77e9594941f8a184004de90362c8174cfdba49b0a98fada5c7609d",
+          "bytes": 10460,
+          "relativeLinkCount": 8
+        },
+        {
+          "source": "scripts/dfet/templates/SECURITY.md",
+          "target": "SECURITY.md",
+          "sha256": "a4f9c1a0225835f706a99edbcafdc7356c7cdb69651d42991424e20a6c1cacfa",
+          "bytes": 4558,
+          "relativeLinkCount": 1
+        },
+        {
+          "source": "scripts/dfet/templates/LICENSE",
+          "target": "LICENSE",
+          "sha256": "caee68d40efaa17247fc58b31ad77edbc35e56aea591f9006ee6f931ca339a47",
+          "bytes": 1074,
+          "relativeLinkCount": 0
+        },
+        {
+          "source": "packages/dfet_core/assets/THIRD_PARTY_NOTICES.md",
+          "target": "packages/core/assets/THIRD_PARTY_NOTICES.md",
+          "sha256": "f60fd1d6146f627456c4acf7bf553655175c38b6e4cbeb04899131499e01f37d",
+          "bytes": 1984,
+          "relativeLinkCount": 0
+        },
+        {
+          "source": "packages/dfet_core/assets/asset-manifest.json",
+          "target": "packages/core/assets/asset-manifest.json",
+          "sha256": "2d3da751370914166c60440e27dbc4db6028019207115de0653c2b312ca88be2",
+          "bytes": 7359,
+          "relativeLinkCount": 0
+        }
+      ]
+    },
+    "wp8": {
+      "applicationEvidence": "PASS",
+      "dist01": "PASS",
+      "sourceRegression": "PASS",
+      "headlessE2e": "PASS",
+      "issues": [],
+      "runs": [
+        {
+          "id": "final-1",
+          "resultSha256": "df4a7c0af817efd543bfc1093b4aa0b779154197b14bd7390e4e547d28a72c8d",
+          "tempRootRemoved": true
+        },
+        {
+          "id": "final-2",
+          "resultSha256": "01ce7f7c8e944dfd3c9724b1560c9f22ee552c36e5a91749283d25687e9c6627",
+          "tempRootRemoved": true
+        }
+      ],
+      "cleanupTest": {
+        "resultSha256": "8cdc68c8b271052e42c249eb90555a78c059f9d79e1c3fc0bf6eafbdda3d2f43",
+        "expectedFailureObserved": true,
+        "tempRootRemoved": true
+      },
+      "dist": {
+        "resultSha256": "c9b5039b5a5859cb428ef17780df3bb581583bcbf4b482d9618d413b9656becb",
+        "scenarioCount": 4,
+        "restored": true,
+        "offlineStatus": 503
+      },
+      "sourceRegressionSummary": {
+        "commandCount": 8,
+        "commandIds": [
+          "core-build",
+          "core-node",
+          "core-test",
+          "runtime-build",
+          "runtime-headless",
+          "runtime-test",
+          "sdk-test",
+          "sdk-typecheck"
+        ],
+        "commandEvidence": [
+          {
+            "id": "core-build",
+            "logSha256": "dfd50d4b7d2e477cd81a4268447c0b5a1f8fbaa0911bd1bf393195f3b9bfa6a7",
+            "outputVerified": true
+          },
+          {
+            "id": "core-test",
+            "logSha256": "8c03b1845b3f5b74e54b6ef7853a0d7db9ae3cde3239a5c4e2008689e0217e07",
+            "outputVerified": true
+          },
+          {
+            "id": "core-node",
+            "logSha256": "a0efe154a113c64c32d014438a0a7e617e8e85bf191a4bb969869a06943b5b93",
+            "outputVerified": true
+          },
+          {
+            "id": "runtime-build",
+            "logSha256": "8b849218a43d83716f340f38ed9b6f6bb7d0566b74c68cfdf4f2beedfda74c9b",
+            "outputVerified": true
+          },
+          {
+            "id": "runtime-test",
+            "logSha256": "f1fd658f2f0fb80ea64a38308d2643154b6fd7665560e620826fd21a137a81e5",
+            "outputVerified": true
+          },
+          {
+            "id": "runtime-headless",
+            "logSha256": "90265d6dac44046918ff3b4ecd69c26b668d8e25cdaa07a20336567198b695ee",
+            "outputVerified": true
+          },
+          {
+            "id": "sdk-typecheck",
+            "logSha256": "986a2c8fc1654245acdcee0b62c6f888d8556bbb267fdf2ba1afb2cdb41aab1f",
+            "outputVerified": true
+          },
+          {
+            "id": "sdk-test",
+            "logSha256": "cb461f953cd5f0c77ec4d86d1704952a30454f0bf0a3f13470a000fd29eb6e28",
+            "outputVerified": true
+          }
+        ],
+        "sdkBuildRemoved": true,
+        "artifactFileSetSha256": "80d410f35f016db2161d7f978f7bed8420e80a439d84fd6dc2ea18f2321b7a7b"
+      },
+      "headlessE2eEvidence": {
+        "resultSha256": "37699acd23bfb3f834de4a5e422f81044def926bc7f632c539c84488a9bc782b",
+        "stageCount": 11,
+        "transport": "circuit",
+        "syntheticFixture": true,
+        "plaintextSHA256": "5c61a0caf6e1f804a22261a42f0734b16f5556424ffac86469bc00f6a47c6aab",
+        "plaintextBytes": 246
+      }
+    },
+    "inputError": null
+  },
+  "curatedAdaptations": [
+    {
+      "target": ".dfet-candidate-root",
+      "adaptedFrom": null,
+      "reason": "Static safety marker required before an existing candidate directory can be replaced."
+    },
+    {
+      "target": "CHANGELOG.md",
+      "adaptedFrom": null,
+      "reason": "Initial 0.1.0 L0 snapshot contents and limits; does not assert public visibility or Gate A approval."
+    },
+    {
+      "target": "LICENSE",
+      "adaptedFrom": null,
+      "reason": "MIT license text approved by Owner through LEGAL-01 on 2026-12-10; later material changes require review."
+    },
+    {
+      "target": "package.json",
+      "adaptedFrom": null,
+      "reason": "Minimal independent npm workspace; the Homomuse root manifest is not copied."
+    },
+    {
+      "target": "packages/runtime/scripts/build-headless.mjs",
+      "adaptedFrom": "packages/dfet_runtime/scripts/build-headless.mjs",
+      "reason": "Retarget only the Core source root used by the headless build to ../core."
+    },
+    {
+      "target": "packages/runtime/vitest.headless.config.ts",
+      "adaptedFrom": "packages/dfet_runtime/vitest.headless.config.ts",
+      "reason": "Retarget only the Core source root used by optional headless tests to ../core."
+    },
+    {
+      "target": "README.md",
+      "adaptedFrom": null,
+      "reason": "Public reproduction instructions and verification boundaries; exact-release evidence is reviewed separately."
+    },
+    {
+      "target": "SECURITY.md",
+      "adaptedFrom": null,
+      "reason": "Explicit DRAFT security boundary and response-gap notice; no response channel is invented."
+    }
+  ],
+  "manualReview": {
+    "engineering": [
+      "ENG-01",
+      "ENG-02",
+      "ENG-03",
+      "OPS-01",
+      "DEPLOY-01"
+    ],
+    "ownerLegal": [
+      "Structured LEGAL-01, REL-03-PREP, GOV-02, and final-snapshot document evidence"
+    ],
+    "subsequent": [
+      "REL-01 clean-room and formal Gate A signing",
+      "REL-03-ACTIVATE after public visibility and before announcement"
+    ],
+    "independentPrivateProxy": [
+      "SEC-03 is independent and NOT-APPLICABLE to L0 Gate A"
+    ]
+  },
+  "disclaimer": "Current evidence only. releaseReviewReady is not a public GO. Scan and verification failures never produce GO."
+}

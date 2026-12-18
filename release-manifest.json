@@ -1,0 +1,1348 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-18T12:09:20.310Z",
+  "exporterVersion": "1.0.0",
+  "source": {
+    "commit": "83a54b295eb31e5f1ad248a8d752a513343f5c65",
+    "worktreeDirty": true,
+    "provenance": "worktree-dirty",
+    "status": {
+      "command": "git status --porcelain=v1 -z --untracked-files=all --no-renames",
+      "generatedCandidateExcluded": ".dfet-candidate",
+      "entryCount": 8296,
+      "trackedEntries": 142,
+      "untrackedEntries": 8154,
+      "statusSha256": "1cf466af35c9798c3b178d10998b9acc04d9d1087583cbb993c436205e9bf7ac",
+      "inputEntries": [
+        {
+          "path": "docs/DFET_PROTOCOL.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/ARCHITECTURE.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/asset-manifest.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/lib/sodium.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/licenses/libsodium-LICENSE.txt",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/licenses/streamsaver-LICENSE.txt",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/mitm.html",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/StreamSaver.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/optional/streamsaver/sw.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/THIRD_PARTY_NOTICES.md",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/worker-body.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/assets/worker.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/jest.config.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/jest.node.config.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/jest.setup.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/package.json",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/asset-integrity.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/blob-registry-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/buffer-pool-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/__mocks__/streamsaver.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/compat-helpers.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/fixtures/golden-vectors.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/compat/golden-compat.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/core-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/file-xchacha20_v2.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/node-sodium.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/optional-browser-file-assets.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/optional-streamsaver-import-failure.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/pq-sharekey-v3.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/scope-boundary.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/__tests__/types-xchacha20_v1.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/asset-integrity.d.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/asset-integrity.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/blob-registry-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/browser-file.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/buffer-pool-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/core-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/dek-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/encrypted-chunk-codec.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/experimental.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/file-stream-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/file-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/header-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/hmac-stream-service-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/homokey.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/index.public.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader-node.js",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader.d.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/libsodium-loader.js",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/pq-sharekey-v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/service-v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/stream-writer.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_core/src/types-xchacha20_v1.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/types-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/worker-manager-xchacha20_v3.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/src/worker-types-xchacha20_v2.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_core/vite.config.ts",
+          "status": " M"
+        },
+        {
+          "path": "packages/dfet_runtime/dependency-audit-review.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/package.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/build-headless.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/dependency-audit-glob7.cjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/import-smoke.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/import-smoke.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/scripts/optional-browser-file-smoke.mjs",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/deployment-defaults.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/download-service.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-capability.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-fixture.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/headless-open.node.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/oprf-client.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-close.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-download.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/p2p-client-pool.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/protocol-message.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/proxy-discovery.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/share-link.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/__tests__/upload-pipeline.test.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/download-service.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/capability.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/cli.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/errors.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/headless-open.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/headless/index.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/index.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/oprf-client.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/p2p-client.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/protocol-message.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/proxy-discovery.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/share-link.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/types.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/src/upload-pipeline.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/tsconfig.json",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vite.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vitest.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "packages/dfet_runtime/vitest.headless.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/candidate-root-marker.txt",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/CHANGELOG.md",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/LICENSE",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/README.md",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/root-package.json",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/runtime-build-headless.mjs",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/runtime-vitest.headless.config.ts",
+          "status": "??"
+        },
+        {
+          "path": "scripts/dfet/templates/SECURITY.md",
+          "status": "??"
+        }
+      ]
+    }
+  },
+  "payloadFileSetSha256": "cf1d9c15a473006c8310128a6dfbf4cb3dc3ac56dc160d453ba291b5bdc83482",
+  "files": [
+    {
+      "source": "scripts/dfet/templates/candidate-root-marker.txt",
+      "target": ".dfet-candidate-root",
+      "origin": "curated",
+      "bytes": 27,
+      "sourceSha256": "fc56dcc34edbde3f9b77681984dee18b11a80319782ff7903ed23da6399462a5",
+      "sha256": "fc56dcc34edbde3f9b77681984dee18b11a80319782ff7903ed23da6399462a5",
+      "reason": "Static safety marker required before an existing candidate directory can be replaced."
+    },
+    {
+      "source": "scripts/dfet/templates/CHANGELOG.md",
+      "target": "CHANGELOG.md",
+      "origin": "curated",
+      "bytes": 1127,
+      "sourceSha256": "8117fc7051fffdb1f227d6867e0cd4af8b5653d968e8ec6f5aa617498a33fd9a",
+      "sha256": "8117fc7051fffdb1f227d6867e0cd4af8b5653d968e8ec6f5aa617498a33fd9a",
+      "reason": "Initial 0.1.0 L0 snapshot contents and limits; does not assert public visibility or Gate A approval."
+    },
+    {
+      "source": "scripts/dfet/templates/LICENSE",
+      "target": "LICENSE",
+      "origin": "curated",
+      "bytes": 1074,
+      "sourceSha256": "caee68d40efaa17247fc58b31ad77edbc35e56aea591f9006ee6f931ca339a47",
+      "sha256": "caee68d40efaa17247fc58b31ad77edbc35e56aea591f9006ee6f931ca339a47",
+      "reason": "MIT license text approved by Owner through LEGAL-01 on 2026-12-10; later material changes require review."
+    },
+    {
+      "source": "independent-public-workspace",
+      "target": "package-lock.json",
+      "origin": "generated",
+      "bytes": 437023,
+      "sourceSha256": null,
+      "sha256": "8aa2cd4b1064f31c78d344d73de349bcd91afd4a25f6a396b9bb0147b01b7bf2",
+      "generator": "npx --yes --package npm@11.6.2 npm install --package-lock-only --ignore-scripts --no-audit --no-fund --registry=https://registry.npmjs.org/",
+      "reason": "Generated independently from the minimal public workspace; no upstream root lockfile is copied."
+    },
+    {
+      "source": "scripts/dfet/templates/root-package.json",
+      "target": "package.json",
+      "origin": "curated",
+      "bytes": 297,
+      "sourceSha256": "f75691e43cf8dc0c27378e5cacd913163596dc4c1349cf5b69122e564bc15b77",
+      "sha256": "f75691e43cf8dc0c27378e5cacd913163596dc4c1349cf5b69122e564bc15b77",
+      "reason": "Minimal independent npm workspace; the Homomuse root manifest is not copied."
+    },
+    {
+      "source": "packages/dfet_core/ARCHITECTURE.md",
+      "target": "packages/core/ARCHITECTURE.md",
+      "origin": "exported",
+      "bytes": 24519,
+      "sourceSha256": "54833c61765d3f312e2379b407e7431361fd363df7a0e99068ec3d0b3815ae98",
+      "sha256": "54833c61765d3f312e2379b407e7431361fd363df7a0e99068ec3d0b3815ae98"
+    },
+    {
+      "source": "packages/dfet_core/assets/asset-manifest.json",
+      "target": "packages/core/assets/asset-manifest.json",
+      "origin": "exported",
+      "bytes": 7359,
+      "sourceSha256": "2d3da751370914166c60440e27dbc4db6028019207115de0653c2b312ca88be2",
+      "sha256": "2d3da751370914166c60440e27dbc4db6028019207115de0653c2b312ca88be2"
+    },
+    {
+      "source": "packages/dfet_core/assets/lib/sodium.js",
+      "target": "packages/core/assets/lib/sodium.js",
+      "origin": "exported",
+      "bytes": 1062059,
+      "sourceSha256": "f7c7ff500e6aa4ad3a9a110a7986627172aef90c6cf9a6b6507a8e3ebb19b686",
+      "sha256": "f7c7ff500e6aa4ad3a9a110a7986627172aef90c6cf9a6b6507a8e3ebb19b686"
+    },
+    {
+      "source": "packages/dfet_core/assets/licenses/libsodium-LICENSE.txt",
+      "target": "packages/core/assets/licenses/libsodium-LICENSE.txt",
+      "origin": "exported",
+      "bytes": 839,
+      "sourceSha256": "051795a65af6a45e1022e56b01123e399d28c4d2680681d3e207df2669da5d85",
+      "sha256": "051795a65af6a45e1022e56b01123e399d28c4d2680681d3e207df2669da5d85"
+    },
+    {
+      "source": "packages/dfet_core/assets/licenses/streamsaver-LICENSE.txt",
+      "target": "packages/core/assets/licenses/streamsaver-LICENSE.txt",
+      "origin": "exported",
+      "bytes": 1093,
+      "sourceSha256": "798a0512f56a1ea0b3c2e7cb0c25ab703f90e0417e4ecad88014e4b1fd1b2b16",
+      "sha256": "798a0512f56a1ea0b3c2e7cb0c25ab703f90e0417e4ecad88014e4b1fd1b2b16"
+    },
+    {
+      "source": "packages/dfet_core/assets/optional/streamsaver/mitm.html",
+      "target": "packages/core/assets/optional/streamsaver/mitm.html",
+      "origin": "exported",
+      "bytes": 5544,
+      "sourceSha256": "abc6c853b214aebc57d1abb5d384ce323483119daf813b0ec5f8289f46968e69",
+      "sha256": "abc6c853b214aebc57d1abb5d384ce323483119daf813b0ec5f8289f46968e69"
+    },
+    {
+      "source": "packages/dfet_core/assets/optional/streamsaver/StreamSaver.js",
+      "target": "packages/core/assets/optional/streamsaver/StreamSaver.js",
+      "origin": "exported",
+      "bytes": 10303,
+      "sourceSha256": "a110f78e0b092481dc372901c4d57ae50681d773bc9d55e62356f9a22f17e24b",
+      "sha256": "a110f78e0b092481dc372901c4d57ae50681d773bc9d55e62356f9a22f17e24b"
+    },
+    {
+      "source": "packages/dfet_core/assets/optional/streamsaver/sw.js",
+      "target": "packages/core/assets/optional/streamsaver/sw.js",
+      "origin": "exported",
+      "bytes": 3681,
+      "sourceSha256": "918198fbbd810b63fdedcdb52ef3e1a3b4dd4ae2a9409e2f89487cc93c3b89aa",
+      "sha256": "918198fbbd810b63fdedcdb52ef3e1a3b4dd4ae2a9409e2f89487cc93c3b89aa"
+    },
+    {
+      "source": "packages/dfet_core/assets/THIRD_PARTY_NOTICES.md",
+      "target": "packages/core/assets/THIRD_PARTY_NOTICES.md",
+      "origin": "exported",
+      "bytes": 1984,
+      "sourceSha256": "f60fd1d6146f627456c4acf7bf553655175c38b6e4cbeb04899131499e01f37d",
+      "sha256": "f60fd1d6146f627456c4acf7bf553655175c38b6e4cbeb04899131499e01f37d"
+    },
+    {
+      "source": "packages/dfet_core/assets/worker-body.js",
+      "target": "packages/core/assets/worker-body.js",
+      "origin": "exported",
+      "bytes": 2796,
+      "sourceSha256": "850e89779e3970b3b151f8d24eb1b4ee24a4a3fe048c1bc281c3664fbf1c81e9",
+      "sha256": "850e89779e3970b3b151f8d24eb1b4ee24a4a3fe048c1bc281c3664fbf1c81e9"
+    },
+    {
+      "source": "packages/dfet_core/assets/worker.js",
+      "target": "packages/core/assets/worker.js",
+      "origin": "exported",
+      "bytes": 1064857,
+      "sourceSha256": "be85672919aec351d057fc9f0238d38fef936087de3482f6ebd38eaa037d182f",
+      "sha256": "be85672919aec351d057fc9f0238d38fef936087de3482f6ebd38eaa037d182f"
+    },
+    {
+      "source": "packages/dfet_core/jest.config.js",
+      "target": "packages/core/jest.config.js",
+      "origin": "exported",
+      "bytes": 591,
+      "sourceSha256": "ae0e2768c5d565c5c33ba07fe7eff36ad8e8c566515e29c3cef888797f55c5e5",
+      "sha256": "ae0e2768c5d565c5c33ba07fe7eff36ad8e8c566515e29c3cef888797f55c5e5"
+    },
+    {
+      "source": "packages/dfet_core/jest.node.config.js",
+      "target": "packages/core/jest.node.config.js",
+      "origin": "exported",
+      "bytes": 290,
+      "sourceSha256": "da39ba61e9aa4a88bc8dd1036a5380dfb75f89764f920d6ef2d6e7fae16c0cfa",
+      "sha256": "da39ba61e9aa4a88bc8dd1036a5380dfb75f89764f920d6ef2d6e7fae16c0cfa"
+    },
+    {
+      "source": "packages/dfet_core/jest.setup.js",
+      "target": "packages/core/jest.setup.js",
+      "origin": "exported",
+      "bytes": 4396,
+      "sourceSha256": "dd07932d608b73e9f35fd0e351cee99cb75aa41d22f655842f9726332735b101",
+      "sha256": "dd07932d608b73e9f35fd0e351cee99cb75aa41d22f655842f9726332735b101"
+    },
+    {
+      "source": "packages/dfet_core/package.json",
+      "target": "packages/core/package.json",
+      "origin": "exported",
+      "bytes": 1805,
+      "sourceSha256": "59f3b6a7766151d00255cfc92b71174f44fd02d3f1350523f32cf320cacdae75",
+      "sha256": "59f3b6a7766151d00255cfc92b71174f44fd02d3f1350523f32cf320cacdae75"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/asset-integrity.test.ts",
+      "target": "packages/core/src/__tests__/asset-integrity.test.ts",
+      "origin": "exported",
+      "bytes": 5165,
+      "sourceSha256": "8019acc7aaae352fa088c221b32753a395b80c8fe0b8d1bf3af9bc514c7526fc",
+      "sha256": "8019acc7aaae352fa088c221b32753a395b80c8fe0b8d1bf3af9bc514c7526fc"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/blob-registry-xchacha20_v2.test.ts",
+      "target": "packages/core/src/__tests__/blob-registry-xchacha20_v2.test.ts",
+      "origin": "exported",
+      "bytes": 5298,
+      "sourceSha256": "fa6e9d33b22422bce28ba2d39c11f9737a3fad5112b941c423c4acb7a6b3d05d",
+      "sha256": "fa6e9d33b22422bce28ba2d39c11f9737a3fad5112b941c423c4acb7a6b3d05d"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/buffer-pool-xchacha20_v2.test.ts",
+      "target": "packages/core/src/__tests__/buffer-pool-xchacha20_v2.test.ts",
+      "origin": "exported",
+      "bytes": 1712,
+      "sourceSha256": "bf701c6cedc8cb6291457172a836e359bdc4af07b7a3ee6552c3834ddeb3014f",
+      "sha256": "bf701c6cedc8cb6291457172a836e359bdc4af07b7a3ee6552c3834ddeb3014f"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/compat/__mocks__/streamsaver.js",
+      "target": "packages/core/src/__tests__/compat/__mocks__/streamsaver.js",
+      "origin": "exported",
+      "bytes": 570,
+      "sourceSha256": "9eab4250a0ce41a9aa07cae61ddd71af82f658a9997ded3dcd773ee7110bc376",
+      "sha256": "9eab4250a0ce41a9aa07cae61ddd71af82f658a9997ded3dcd773ee7110bc376"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/compat/compat-helpers.ts",
+      "target": "packages/core/src/__tests__/compat/compat-helpers.ts",
+      "origin": "exported",
+      "bytes": 6829,
+      "sourceSha256": "5f535f8b1da1d08aad7c5d24295b7fc6e2dc9f404fe1ebe83fe72ff4814e46ac",
+      "sha256": "5f535f8b1da1d08aad7c5d24295b7fc6e2dc9f404fe1ebe83fe72ff4814e46ac"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/compat/fixtures/golden-vectors.json",
+      "target": "packages/core/src/__tests__/compat/fixtures/golden-vectors.json",
+      "origin": "exported",
+      "bytes": 177342,
+      "sourceSha256": "eb92fb5bab9fd1ab30a7b60ad5fea6e2954082825c22377e75ba41e1baab6277",
+      "sha256": "eb92fb5bab9fd1ab30a7b60ad5fea6e2954082825c22377e75ba41e1baab6277"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/compat/golden-compat.test.ts",
+      "target": "packages/core/src/__tests__/compat/golden-compat.test.ts",
+      "origin": "exported",
+      "bytes": 8751,
+      "sourceSha256": "347fb762e75c8e1b5ca9d25cc59b2e3faca852ee2440849eb3f6576fc760a16f",
+      "sha256": "347fb762e75c8e1b5ca9d25cc59b2e3faca852ee2440849eb3f6576fc760a16f"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/core-xchacha20_v2.test.ts",
+      "target": "packages/core/src/__tests__/core-xchacha20_v2.test.ts",
+      "origin": "exported",
+      "bytes": 4825,
+      "sourceSha256": "8d752e15b70841aa9f7d56806c1d266c11a9813ec177905ebd58ebd46d5c2db6",
+      "sha256": "8d752e15b70841aa9f7d56806c1d266c11a9813ec177905ebd58ebd46d5c2db6"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/file-xchacha20_v2.test.ts",
+      "target": "packages/core/src/__tests__/file-xchacha20_v2.test.ts",
+      "origin": "exported",
+      "bytes": 8368,
+      "sourceSha256": "784a40038fec87a7566e3d35a8bbc081de8bc085bdb481fa69e3f226690d9e88",
+      "sha256": "784a40038fec87a7566e3d35a8bbc081de8bc085bdb481fa69e3f226690d9e88"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/node-sodium.node.ts",
+      "target": "packages/core/src/__tests__/node-sodium.node.ts",
+      "origin": "exported",
+      "bytes": 2200,
+      "sourceSha256": "1c18642bc5700606f033c217e602ec49c4eeaace6c6b50eacc518bdc357aa564",
+      "sha256": "1c18642bc5700606f033c217e602ec49c4eeaace6c6b50eacc518bdc357aa564"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/optional-browser-file-assets.test.ts",
+      "target": "packages/core/src/__tests__/optional-browser-file-assets.test.ts",
+      "origin": "exported",
+      "bytes": 6073,
+      "sourceSha256": "cfcaa6dc016cf13e9a36c5efec89862f3399a31cf771d4a63aaea36780783ca2",
+      "sha256": "cfcaa6dc016cf13e9a36c5efec89862f3399a31cf771d4a63aaea36780783ca2"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/optional-streamsaver-import-failure.test.ts",
+      "target": "packages/core/src/__tests__/optional-streamsaver-import-failure.test.ts",
+      "origin": "exported",
+      "bytes": 446,
+      "sourceSha256": "9a6cdddc67376818fca2f90c972dee35792c66eae03bfb89b2d430500ca78667",
+      "sha256": "9a6cdddc67376818fca2f90c972dee35792c66eae03bfb89b2d430500ca78667"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/pq-sharekey-v3.test.ts",
+      "target": "packages/core/src/__tests__/pq-sharekey-v3.test.ts",
+      "origin": "exported",
+      "bytes": 8988,
+      "sourceSha256": "a0d58225188afd97ab201f877802dbd770b3bde3cfcae66af88c531537d80083",
+      "sha256": "a0d58225188afd97ab201f877802dbd770b3bde3cfcae66af88c531537d80083"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/scope-boundary.test.ts",
+      "target": "packages/core/src/__tests__/scope-boundary.test.ts",
+      "origin": "exported",
+      "bytes": 3006,
+      "sourceSha256": "9dba55ee0fb9d3fba0801dda848f812dbfc58a83ebc4529435e4eee8f4ce7159",
+      "sha256": "9dba55ee0fb9d3fba0801dda848f812dbfc58a83ebc4529435e4eee8f4ce7159"
+    },
+    {
+      "source": "packages/dfet_core/src/__tests__/types-xchacha20_v1.test.ts",
+      "target": "packages/core/src/__tests__/types-xchacha20_v1.test.ts",
+      "origin": "exported",
+      "bytes": 4155,
+      "sourceSha256": "f38010a667e64bf2831bd6b1c25a09c1074d20047f7dc9f507cfa7623d6096c6",
+      "sha256": "f38010a667e64bf2831bd6b1c25a09c1074d20047f7dc9f507cfa7623d6096c6"
+    },
+    {
+      "source": "packages/dfet_core/src/asset-integrity.d.ts",
+      "target": "packages/core/src/asset-integrity.d.ts",
+      "origin": "exported",
+      "bytes": 206,
+      "sourceSha256": "ef045ec8339ec4f12cf4f00c9d3488cf5cfaeefa25badd8bab452b61d48397c4",
+      "sha256": "ef045ec8339ec4f12cf4f00c9d3488cf5cfaeefa25badd8bab452b61d48397c4"
+    },
+    {
+      "source": "packages/dfet_core/src/asset-integrity.js",
+      "target": "packages/core/src/asset-integrity.js",
+      "origin": "exported",
+      "bytes": 1742,
+      "sourceSha256": "2a792ca969a3a3bbde9a3f556718136447a5eeacc6370ed013325ddd4b7ae3ad",
+      "sha256": "2a792ca969a3a3bbde9a3f556718136447a5eeacc6370ed013325ddd4b7ae3ad"
+    },
+    {
+      "source": "packages/dfet_core/src/blob-registry-xchacha20_v2.ts",
+      "target": "packages/core/src/blob-registry-xchacha20_v2.ts",
+      "origin": "exported",
+      "bytes": 5660,
+      "sourceSha256": "0d9929f3847248abc31881666f4ec56f8dd3d06e649d42b5da068e3d3c8b8f70",
+      "sha256": "0d9929f3847248abc31881666f4ec56f8dd3d06e649d42b5da068e3d3c8b8f70"
+    },
+    {
+      "source": "packages/dfet_core/src/browser-file.ts",
+      "target": "packages/core/src/browser-file.ts",
+      "origin": "exported",
+      "bytes": 303,
+      "sourceSha256": "9776cb2142af7aedbf8d173e11b3b3b2cd5f8328362a9e275b1afacdb6892531",
+      "sha256": "9776cb2142af7aedbf8d173e11b3b3b2cd5f8328362a9e275b1afacdb6892531"
+    },
+    {
+      "source": "packages/dfet_core/src/buffer-pool-xchacha20_v2.ts",
+      "target": "packages/core/src/buffer-pool-xchacha20_v2.ts",
+      "origin": "exported",
+      "bytes": 4627,
+      "sourceSha256": "aa9312a51125c532bf9378136fab6ed92cbf2272b1bf4ef4d9b68332bd9d948c",
+      "sha256": "aa9312a51125c532bf9378136fab6ed92cbf2272b1bf4ef4d9b68332bd9d948c"
+    },
+    {
+      "source": "packages/dfet_core/src/core-xchacha20_v3.ts",
+      "target": "packages/core/src/core-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 14879,
+      "sourceSha256": "7264fc7856effc04d4c1e7b4e82532f2a5bc81a51f1eb17ccf32ec90ddf48625",
+      "sha256": "7264fc7856effc04d4c1e7b4e82532f2a5bc81a51f1eb17ccf32ec90ddf48625"
+    },
+    {
+      "source": "packages/dfet_core/src/dek-xchacha20_v2.ts",
+      "target": "packages/core/src/dek-xchacha20_v2.ts",
+      "origin": "exported",
+      "bytes": 6456,
+      "sourceSha256": "f657e9a9b94c0cb0567f7fb192b2c03fca44d7e5ad9fb4b9987aae86357e98d0",
+      "sha256": "f657e9a9b94c0cb0567f7fb192b2c03fca44d7e5ad9fb4b9987aae86357e98d0"
+    },
+    {
+      "source": "packages/dfet_core/src/encrypted-chunk-codec.ts",
+      "target": "packages/core/src/encrypted-chunk-codec.ts",
+      "origin": "exported",
+      "bytes": 2087,
+      "sourceSha256": "028ad713fe656201c220686c687834c36614624de24c6332d685614e21b6c887",
+      "sha256": "028ad713fe656201c220686c687834c36614624de24c6332d685614e21b6c887"
+    },
+    {
+      "source": "packages/dfet_core/src/experimental.ts",
+      "target": "packages/core/src/experimental.ts",
+      "origin": "exported",
+      "bytes": 501,
+      "sourceSha256": "1bda03daddd7deb08a6e569980e99436f01f852958fff5f8c44396c323e6bf0b",
+      "sha256": "1bda03daddd7deb08a6e569980e99436f01f852958fff5f8c44396c323e6bf0b"
+    },
+    {
+      "source": "packages/dfet_core/src/file-stream-xchacha20_v2.ts",
+      "target": "packages/core/src/file-stream-xchacha20_v2.ts",
+      "origin": "exported",
+      "bytes": 7393,
+      "sourceSha256": "b277f14894a9487b74a34e8bb2932afb19b8af91461ee17f0cfe8b79026c4ea4",
+      "sha256": "b277f14894a9487b74a34e8bb2932afb19b8af91461ee17f0cfe8b79026c4ea4"
+    },
+    {
+      "source": "packages/dfet_core/src/file-xchacha20_v3.ts",
+      "target": "packages/core/src/file-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 42684,
+      "sourceSha256": "9b4a7cc7e47740c4d951620f154aad38e26bdf3f2d9949bafc0a36ddf20c1d5e",
+      "sha256": "9b4a7cc7e47740c4d951620f154aad38e26bdf3f2d9949bafc0a36ddf20c1d5e"
+    },
+    {
+      "source": "packages/dfet_core/src/header-xchacha20_v3.ts",
+      "target": "packages/core/src/header-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 13321,
+      "sourceSha256": "5923be29aad109322d73a071b122952963bb01500cf822a93e2ee8cb9b0e26cc",
+      "sha256": "5923be29aad109322d73a071b122952963bb01500cf822a93e2ee8cb9b0e26cc"
+    },
+    {
+      "source": "packages/dfet_core/src/hmac-stream-service-xchacha20_v3.ts",
+      "target": "packages/core/src/hmac-stream-service-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 7673,
+      "sourceSha256": "53246070f5f07f0bd1236214819edb4f9581a675e8bb5b339efaf88764991276",
+      "sha256": "53246070f5f07f0bd1236214819edb4f9581a675e8bb5b339efaf88764991276"
+    },
+    {
+      "source": "packages/dfet_core/src/homokey.ts",
+      "target": "packages/core/src/homokey.ts",
+      "origin": "exported",
+      "bytes": 5333,
+      "sourceSha256": "0e50365ef84b6f68a278d8c37466b55c5b3e05cde8c22e597dca97bf1928247d",
+      "sha256": "0e50365ef84b6f68a278d8c37466b55c5b3e05cde8c22e597dca97bf1928247d"
+    },
+    {
+      "source": "packages/dfet_core/src/index.public.ts",
+      "target": "packages/core/src/index.ts",
+      "origin": "exported",
+      "bytes": 1037,
+      "sourceSha256": "1c454b8623d5d86391bdc24792146e8596ab52e2d9d9dd821fcfef65ca5ee702",
+      "sha256": "1c454b8623d5d86391bdc24792146e8596ab52e2d9d9dd821fcfef65ca5ee702"
+    },
+    {
+      "source": "packages/dfet_core/src/libsodium-loader-node.js",
+      "target": "packages/core/src/libsodium-loader-node.js",
+      "origin": "exported",
+      "bytes": 486,
+      "sourceSha256": "6b4983fc5e79a6780860bbeec6b592766f510280d4708f960e245cc3372b36e4",
+      "sha256": "6b4983fc5e79a6780860bbeec6b592766f510280d4708f960e245cc3372b36e4"
+    },
+    {
+      "source": "packages/dfet_core/src/libsodium-loader.d.ts",
+      "target": "packages/core/src/libsodium-loader.d.ts",
+      "origin": "exported",
+      "bytes": 247,
+      "sourceSha256": "0981501f903f4fafba2bf3b1e935f3fd77728cb7763274b48282235be7f71ee5",
+      "sha256": "0981501f903f4fafba2bf3b1e935f3fd77728cb7763274b48282235be7f71ee5"
+    },
+    {
+      "source": "packages/dfet_core/src/libsodium-loader.js",
+      "target": "packages/core/src/libsodium-loader.js",
+      "origin": "exported",
+      "bytes": 2268,
+      "sourceSha256": "4b6f2182f7c448386c68b5e4bb03e3bf36c05f186cb6e3036fa7b713adae0b96",
+      "sha256": "4b6f2182f7c448386c68b5e4bb03e3bf36c05f186cb6e3036fa7b713adae0b96"
+    },
+    {
+      "source": "packages/dfet_core/src/node.ts",
+      "target": "packages/core/src/node.ts",
+      "origin": "exported",
+      "bytes": 402,
+      "sourceSha256": "252a8fcab75418e3f8da5a9fbc58956fc4e8bab69431ff858abee10d87df59b2",
+      "sha256": "252a8fcab75418e3f8da5a9fbc58956fc4e8bab69431ff858abee10d87df59b2"
+    },
+    {
+      "source": "packages/dfet_core/src/pq-sharekey-v3.ts",
+      "target": "packages/core/src/pq-sharekey-v3.ts",
+      "origin": "exported",
+      "bytes": 11303,
+      "sourceSha256": "b5512f9ea3724c3845ac924a90fbf6df1d1ce048714451a6d01d6f3627e64edc",
+      "sha256": "b5512f9ea3724c3845ac924a90fbf6df1d1ce048714451a6d01d6f3627e64edc"
+    },
+    {
+      "source": "packages/dfet_core/src/service-v3.ts",
+      "target": "packages/core/src/service-v3.ts",
+      "origin": "exported",
+      "bytes": 6825,
+      "sourceSha256": "83b8408c3ee4cc9362950706877e1201d05fdbcc0d058b3967db57b711ff5893",
+      "sha256": "83b8408c3ee4cc9362950706877e1201d05fdbcc0d058b3967db57b711ff5893"
+    },
+    {
+      "source": "packages/dfet_core/src/stream-writer.ts",
+      "target": "packages/core/src/stream-writer.ts",
+      "origin": "exported",
+      "bytes": 6729,
+      "sourceSha256": "a66744738b84ad2532086945b0f003516bdcdcda993e79c46685232d75f24bd3",
+      "sha256": "a66744738b84ad2532086945b0f003516bdcdcda993e79c46685232d75f24bd3"
+    },
+    {
+      "source": "packages/dfet_core/src/streamsaver.d.ts",
+      "target": "packages/core/src/streamsaver.d.ts",
+      "origin": "exported",
+      "bytes": 326,
+      "sourceSha256": "a6284093382a5f0dd10e530d9b0f5e4ea36fa24e8c3209f16c9bf9250f910f9a",
+      "sha256": "a6284093382a5f0dd10e530d9b0f5e4ea36fa24e8c3209f16c9bf9250f910f9a"
+    },
+    {
+      "source": "packages/dfet_core/src/types-xchacha20_v1.ts",
+      "target": "packages/core/src/types-xchacha20_v1.ts",
+      "origin": "exported",
+      "bytes": 5191,
+      "sourceSha256": "00597506cb5636fa0dac504f0742d5a40d3ce439fb7b21dab582021592523e17",
+      "sha256": "00597506cb5636fa0dac504f0742d5a40d3ce439fb7b21dab582021592523e17"
+    },
+    {
+      "source": "packages/dfet_core/src/types-xchacha20_v3.ts",
+      "target": "packages/core/src/types-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 7983,
+      "sourceSha256": "6fba1de8fa3c481f198340b8ca4c21329b36da059ebc5d2b1ec11437d457b168",
+      "sha256": "6fba1de8fa3c481f198340b8ca4c21329b36da059ebc5d2b1ec11437d457b168"
+    },
+    {
+      "source": "packages/dfet_core/src/worker-manager-xchacha20_v3.ts",
+      "target": "packages/core/src/worker-manager-xchacha20_v3.ts",
+      "origin": "exported",
+      "bytes": 15882,
+      "sourceSha256": "7097ab5658b894dabb1286c418be86ae0bd33896ae831488ccfd05607f0c3893",
+      "sha256": "7097ab5658b894dabb1286c418be86ae0bd33896ae831488ccfd05607f0c3893"
+    },
+    {
+      "source": "packages/dfet_core/src/worker-types-xchacha20_v2.ts",
+      "target": "packages/core/src/worker-types-xchacha20_v2.ts",
+      "origin": "exported",
+      "bytes": 1067,
+      "sourceSha256": "3dc1f742a7248459e88e75e43d90c7ed30606635113ec12b5a1b40b010118625",
+      "sha256": "3dc1f742a7248459e88e75e43d90c7ed30606635113ec12b5a1b40b010118625"
+    },
+    {
+      "source": "packages/dfet_core/src/worker.d.ts",
+      "target": "packages/core/src/worker.d.ts",
+      "origin": "exported",
+      "bytes": 272,
+      "sourceSha256": "2a745244bb0f991a0791f70b86a6a4755f3743f5c81bc06c51b2b247020466ae",
+      "sha256": "2a745244bb0f991a0791f70b86a6a4755f3743f5c81bc06c51b2b247020466ae"
+    },
+    {
+      "source": "packages/dfet_core/tsconfig.json",
+      "target": "packages/core/tsconfig.json",
+      "origin": "exported",
+      "bytes": 544,
+      "sourceSha256": "79c2a8efdb6b1bd7d54732142cd842fcc5a83a37f80ab7c72283d681cf27641e",
+      "sha256": "79c2a8efdb6b1bd7d54732142cd842fcc5a83a37f80ab7c72283d681cf27641e"
+    },
+    {
+      "source": "packages/dfet_core/vite.config.ts",
+      "target": "packages/core/vite.config.ts",
+      "origin": "exported",
+      "bytes": 1229,
+      "sourceSha256": "e1a0c77523b23bcb01ed76cedf1a981c9772f0b8e58d28a29898a57d94e78b58",
+      "sha256": "e1a0c77523b23bcb01ed76cedf1a981c9772f0b8e58d28a29898a57d94e78b58"
+    },
+    {
+      "source": "packages/dfet_runtime/dependency-audit-review.json",
+      "target": "packages/runtime/dependency-audit-review.json",
+      "origin": "exported",
+      "bytes": 2027,
+      "sourceSha256": "fa59239e5b2158385384f9117cdace555a58c9a7809f9a558acc17585cbf104c",
+      "sha256": "fa59239e5b2158385384f9117cdace555a58c9a7809f9a558acc17585cbf104c"
+    },
+    {
+      "source": "packages/dfet_runtime/package.json",
+      "target": "packages/runtime/package.json",
+      "origin": "exported",
+      "bytes": 1868,
+      "sourceSha256": "c187382f2940a411672b0f0624a522c3eeedeb0562671d23b95afb67cbd8509e",
+      "sha256": "c187382f2940a411672b0f0624a522c3eeedeb0562671d23b95afb67cbd8509e"
+    },
+    {
+      "source": "scripts/dfet/templates/runtime-build-headless.mjs",
+      "target": "packages/runtime/scripts/build-headless.mjs",
+      "origin": "curated",
+      "bytes": 1071,
+      "sourceSha256": "673859a9942fee142a3e2da4409f61c34aa2fa0ce423461afc9b188afd6b3dee",
+      "sha256": "673859a9942fee142a3e2da4409f61c34aa2fa0ce423461afc9b188afd6b3dee",
+      "adaptedFrom": "packages/dfet_runtime/scripts/build-headless.mjs",
+      "adaptedFromSha256": "aa0fe5553f3b34214ef982b5ff91e888df38e998fad192d94baec4123edf8c29",
+      "reason": "Retarget only the Core source root used by the headless build to ../core."
+    },
+    {
+      "source": "packages/dfet_runtime/scripts/dependency-audit-glob7.cjs",
+      "target": "packages/runtime/scripts/dependency-audit-glob7.cjs",
+      "origin": "exported",
+      "bytes": 2882,
+      "sourceSha256": "9d633401934935ca008ee8960d020a70ab7a29f420b76001c7a8635cee26cfe2",
+      "sha256": "9d633401934935ca008ee8960d020a70ab7a29f420b76001c7a8635cee26cfe2"
+    },
+    {
+      "source": "packages/dfet_runtime/scripts/import-smoke.mjs",
+      "target": "packages/runtime/scripts/import-smoke.mjs",
+      "origin": "exported",
+      "bytes": 7334,
+      "sourceSha256": "7e88dfce66a485efdfd614a39c50905d00c68415a77948b313c980051476d4b8",
+      "sha256": "7e88dfce66a485efdfd614a39c50905d00c68415a77948b313c980051476d4b8"
+    },
+    {
+      "source": "packages/dfet_runtime/scripts/import-smoke.ts",
+      "target": "packages/runtime/scripts/import-smoke.ts",
+      "origin": "exported",
+      "bytes": 1086,
+      "sourceSha256": "5126edc09185c73e161829210747ec0c2b474081974065cc9b5ef0c9852dc942",
+      "sha256": "5126edc09185c73e161829210747ec0c2b474081974065cc9b5ef0c9852dc942"
+    },
+    {
+      "source": "packages/dfet_runtime/scripts/optional-browser-file-smoke.mjs",
+      "target": "packages/runtime/scripts/optional-browser-file-smoke.mjs",
+      "origin": "exported",
+      "bytes": 13972,
+      "sourceSha256": "b401f2b7f66d753ea21769da66070d3a3946f6ec535860afe74b39151a444fe6",
+      "sha256": "b401f2b7f66d753ea21769da66070d3a3946f6ec535860afe74b39151a444fe6"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/deployment-defaults.test.ts",
+      "target": "packages/runtime/src/__tests__/deployment-defaults.test.ts",
+      "origin": "exported",
+      "bytes": 1189,
+      "sourceSha256": "f2b82642dbcd5f84d4773f8016edba964397b9380fdb147ae5de5a1458c6a9c0",
+      "sha256": "f2b82642dbcd5f84d4773f8016edba964397b9380fdb147ae5de5a1458c6a9c0"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/download-service.test.ts",
+      "target": "packages/runtime/src/__tests__/download-service.test.ts",
+      "origin": "exported",
+      "bytes": 7078,
+      "sourceSha256": "8c5a093cadfb1883732bfae5d050b27fe0b32053b86e39d0816b8ec225d4c03e",
+      "sha256": "8c5a093cadfb1883732bfae5d050b27fe0b32053b86e39d0816b8ec225d4c03e"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/headless-capability.node.ts",
+      "target": "packages/runtime/src/__tests__/headless-capability.node.ts",
+      "origin": "exported",
+      "bytes": 2162,
+      "sourceSha256": "911035bf19c51025c39b06848299c6b1ae7abe3f238e4c5c359303357b9eb3b3",
+      "sha256": "911035bf19c51025c39b06848299c6b1ae7abe3f238e4c5c359303357b9eb3b3"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/headless-fixture.ts",
+      "target": "packages/runtime/src/__tests__/headless-fixture.ts",
+      "origin": "exported",
+      "bytes": 2306,
+      "sourceSha256": "948e184c1692b6313e2c5b16739d30a132b68356a137a0d0b83cdcb30dee1d6c",
+      "sha256": "948e184c1692b6313e2c5b16739d30a132b68356a137a0d0b83cdcb30dee1d6c"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/headless-open.node.ts",
+      "target": "packages/runtime/src/__tests__/headless-open.node.ts",
+      "origin": "exported",
+      "bytes": 9443,
+      "sourceSha256": "88f3818096c1eeda1bf310f83162cd7ff889c7bc771befd4dbd90164236ddd03",
+      "sha256": "88f3818096c1eeda1bf310f83162cd7ff889c7bc771befd4dbd90164236ddd03"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/oprf-client.test.ts",
+      "target": "packages/runtime/src/__tests__/oprf-client.test.ts",
+      "origin": "exported",
+      "bytes": 10828,
+      "sourceSha256": "9831f4f3b4a56490566abf9a68febfaa3bf30a263fbe0a198b416708b40e96f4",
+      "sha256": "9831f4f3b4a56490566abf9a68febfaa3bf30a263fbe0a198b416708b40e96f4"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/p2p-client-close.test.ts",
+      "target": "packages/runtime/src/__tests__/p2p-client-close.test.ts",
+      "origin": "exported",
+      "bytes": 1380,
+      "sourceSha256": "7d73eff81ae8fb01243d72c5eb555124e7122b2683622cb6962a91427fd42755",
+      "sha256": "7d73eff81ae8fb01243d72c5eb555124e7122b2683622cb6962a91427fd42755"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/p2p-client-download.test.ts",
+      "target": "packages/runtime/src/__tests__/p2p-client-download.test.ts",
+      "origin": "exported",
+      "bytes": 13862,
+      "sourceSha256": "b1d1d1d4daa490b1f5105a6321c3b2148047bc616084b36a69d4a63ec7861673",
+      "sha256": "b1d1d1d4daa490b1f5105a6321c3b2148047bc616084b36a69d4a63ec7861673"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/p2p-client-pool.test.ts",
+      "target": "packages/runtime/src/__tests__/p2p-client-pool.test.ts",
+      "origin": "exported",
+      "bytes": 9449,
+      "sourceSha256": "7fd96c4c627927a468959cf9968a519eb1eeb1f1df4a0408ae2ed7edcc25c33b",
+      "sha256": "7fd96c4c627927a468959cf9968a519eb1eeb1f1df4a0408ae2ed7edcc25c33b"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/protocol-message.test.ts",
+      "target": "packages/runtime/src/__tests__/protocol-message.test.ts",
+      "origin": "exported",
+      "bytes": 6883,
+      "sourceSha256": "46154eb0a94f5a550391815823dd2ca2e1f9f7e3a1230961a124870148a2131d",
+      "sha256": "46154eb0a94f5a550391815823dd2ca2e1f9f7e3a1230961a124870148a2131d"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/proxy-discovery.test.ts",
+      "target": "packages/runtime/src/__tests__/proxy-discovery.test.ts",
+      "origin": "exported",
+      "bytes": 5856,
+      "sourceSha256": "2f499fe64cc8e89ef76211971139f60d719a266f04fc3c252cba6cfd9c96dc05",
+      "sha256": "2f499fe64cc8e89ef76211971139f60d719a266f04fc3c252cba6cfd9c96dc05"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/share-link.test.ts",
+      "target": "packages/runtime/src/__tests__/share-link.test.ts",
+      "origin": "exported",
+      "bytes": 7567,
+      "sourceSha256": "e1516743ee173d60aaad37dc864600d16a64e8af7b50d9ffa2232e0c1ff39475",
+      "sha256": "e1516743ee173d60aaad37dc864600d16a64e8af7b50d9ffa2232e0c1ff39475"
+    },
+    {
+      "source": "packages/dfet_runtime/src/__tests__/upload-pipeline.test.ts",
+      "target": "packages/runtime/src/__tests__/upload-pipeline.test.ts",
+      "origin": "exported",
+      "bytes": 10849,
+      "sourceSha256": "7e7a7663d59a62f2f60a18b88bf21a126fb2950eb177d06cc2470183263c224a",
+      "sha256": "7e7a7663d59a62f2f60a18b88bf21a126fb2950eb177d06cc2470183263c224a"
+    },
+    {
+      "source": "packages/dfet_runtime/src/download-service.ts",
+      "target": "packages/runtime/src/download-service.ts",
+      "origin": "exported",
+      "bytes": 7346,
+      "sourceSha256": "77cbdea412ada82810e2834c114f1ac5931204aed7a5a22e669395cbf923033a",
+      "sha256": "77cbdea412ada82810e2834c114f1ac5931204aed7a5a22e669395cbf923033a"
+    },
+    {
+      "source": "packages/dfet_runtime/src/headless/capability.ts",
+      "target": "packages/runtime/src/headless/capability.ts",
+      "origin": "exported",
+      "bytes": 3936,
+      "sourceSha256": "e21672b873fcec5602521d5199cc784c02253bb95d63912745c949b6b9b78dce",
+      "sha256": "e21672b873fcec5602521d5199cc784c02253bb95d63912745c949b6b9b78dce"
+    },
+    {
+      "source": "packages/dfet_runtime/src/headless/cli.ts",
+      "target": "packages/runtime/src/headless/cli.ts",
+      "origin": "exported",
+      "bytes": 3725,
+      "sourceSha256": "b1db45b320b5f0d97828db5b060a9c3ca18e1c965b1e6227b389952b9995e3b2",
+      "sha256": "b1db45b320b5f0d97828db5b060a9c3ca18e1c965b1e6227b389952b9995e3b2"
+    },
+    {
+      "source": "packages/dfet_runtime/src/headless/errors.ts",
+      "target": "packages/runtime/src/headless/errors.ts",
+      "origin": "exported",
+      "bytes": 2724,
+      "sourceSha256": "6bae4dbbca8f89fabc71fba31542c5ef9119d6d8eb68465b0c31f3bd9ac38f70",
+      "sha256": "6bae4dbbca8f89fabc71fba31542c5ef9119d6d8eb68465b0c31f3bd9ac38f70"
+    },
+    {
+      "source": "packages/dfet_runtime/src/headless/headless-open.ts",
+      "target": "packages/runtime/src/headless/headless-open.ts",
+      "origin": "exported",
+      "bytes": 15821,
+      "sourceSha256": "5f9d39547357b0855d07b77e70101883445b769abec00fbf5107ac97ca6aae0d",
+      "sha256": "5f9d39547357b0855d07b77e70101883445b769abec00fbf5107ac97ca6aae0d"
+    },
+    {
+      "source": "packages/dfet_runtime/src/headless/index.ts",
+      "target": "packages/runtime/src/headless/index.ts",
+      "origin": "exported",
+      "bytes": 500,
+      "sourceSha256": "4b515d4c71a5b9bdfc3d179e41b7a964e489304142e66e2bac10b87e7a2ddfa6",
+      "sha256": "4b515d4c71a5b9bdfc3d179e41b7a964e489304142e66e2bac10b87e7a2ddfa6"
+    },
+    {
+      "source": "packages/dfet_runtime/src/index.ts",
+      "target": "packages/runtime/src/index.ts",
+      "origin": "exported",
+      "bytes": 2366,
+      "sourceSha256": "fb1906a302d3f1fcf447c1639e09da498f606acfb8c110ce6afeeed08c6c5a4e",
+      "sha256": "fb1906a302d3f1fcf447c1639e09da498f606acfb8c110ce6afeeed08c6c5a4e"
+    },
+    {
+      "source": "packages/dfet_runtime/src/oprf-client.ts",
+      "target": "packages/runtime/src/oprf-client.ts",
+      "origin": "exported",
+      "bytes": 11531,
+      "sourceSha256": "ec4b7446c2bd1eba3151cb9827ce27d04c8057739cc9955194cfb995b09b4025",
+      "sha256": "ec4b7446c2bd1eba3151cb9827ce27d04c8057739cc9955194cfb995b09b4025"
+    },
+    {
+      "source": "packages/dfet_runtime/src/p2p-client.ts",
+      "target": "packages/runtime/src/p2p-client.ts",
+      "origin": "exported",
+      "bytes": 38225,
+      "sourceSha256": "c87743fc9aa2419df11302f1b303c9aa68dfc812583adcee2caf12cdd54d8cc6",
+      "sha256": "c87743fc9aa2419df11302f1b303c9aa68dfc812583adcee2caf12cdd54d8cc6"
+    },
+    {
+      "source": "packages/dfet_runtime/src/protocol-message.ts",
+      "target": "packages/runtime/src/protocol-message.ts",
+      "origin": "exported",
+      "bytes": 7432,
+      "sourceSha256": "c3912a40cdfcb96a5927427fe14d084a823d3e1aaa4986a2ceaa120ca88aafee",
+      "sha256": "c3912a40cdfcb96a5927427fe14d084a823d3e1aaa4986a2ceaa120ca88aafee"
+    },
+    {
+      "source": "packages/dfet_runtime/src/proxy-discovery.ts",
+      "target": "packages/runtime/src/proxy-discovery.ts",
+      "origin": "exported",
+      "bytes": 5299,
+      "sourceSha256": "b4e00f1fc68928dd9bdfc6bd838f4277def513a3d3f34ddb62f94605d496608e",
+      "sha256": "b4e00f1fc68928dd9bdfc6bd838f4277def513a3d3f34ddb62f94605d496608e"
+    },
+    {
+      "source": "packages/dfet_runtime/src/share-link.ts",
+      "target": "packages/runtime/src/share-link.ts",
+      "origin": "exported",
+      "bytes": 17417,
+      "sourceSha256": "d64689aad0d172f2f9a95aecf0fd7499b0260f98e9b2e8402bd250feb41fd34b",
+      "sha256": "d64689aad0d172f2f9a95aecf0fd7499b0260f98e9b2e8402bd250feb41fd34b"
+    },
+    {
+      "source": "packages/dfet_runtime/src/types.ts",
+      "target": "packages/runtime/src/types.ts",
+      "origin": "exported",
+      "bytes": 4070,
+      "sourceSha256": "1669211e94607f21e8fc938a47f506f38982f13f1d9c0ab21f24248e2dd9ac1d",
+      "sha256": "1669211e94607f21e8fc938a47f506f38982f13f1d9c0ab21f24248e2dd9ac1d"
+    },
+    {
+      "source": "packages/dfet_runtime/src/upload-pipeline.ts",
+      "target": "packages/runtime/src/upload-pipeline.ts",
+      "origin": "exported",
+      "bytes": 27504,
+      "sourceSha256": "a1eb236d5e70cbba28f458160a3a4c3a14d3dfb69bca52f96115496fce1a4fb9",
+      "sha256": "a1eb236d5e70cbba28f458160a3a4c3a14d3dfb69bca52f96115496fce1a4fb9"
+    },
+    {
+      "source": "packages/dfet_runtime/tsconfig.json",
+      "target": "packages/runtime/tsconfig.json",
+      "origin": "exported",
+      "bytes": 513,
+      "sourceSha256": "8074c12780a0045e15719218dfce209d145fc35f3a765c46bab080b44d09d096",
+      "sha256": "8074c12780a0045e15719218dfce209d145fc35f3a765c46bab080b44d09d096"
+    },
+    {
+      "source": "packages/dfet_runtime/vite.config.ts",
+      "target": "packages/runtime/vite.config.ts",
+      "origin": "exported",
+      "bytes": 961,
+      "sourceSha256": "547c7d16020f6ad75c5ca61226645a190286e3d1a69253a904492daef1c6d2e4",
+      "sha256": "547c7d16020f6ad75c5ca61226645a190286e3d1a69253a904492daef1c6d2e4"
+    },
+    {
+      "source": "packages/dfet_runtime/vitest.config.ts",
+      "target": "packages/runtime/vitest.config.ts",
+      "origin": "exported",
+      "bytes": 212,
+      "sourceSha256": "fc52448e3d30202a0ee6106ab4deeee34a7c5407f038c16a37b3a405658b775d",
+      "sha256": "fc52448e3d30202a0ee6106ab4deeee34a7c5407f038c16a37b3a405658b775d"
+    },
+    {
+      "source": "scripts/dfet/templates/runtime-vitest.headless.config.ts",
+      "target": "packages/runtime/vitest.headless.config.ts",
+      "origin": "curated",
+      "bytes": 493,
+      "sourceSha256": "c88d6f8254351197ea9f5b365488f1a2cd3db2ce5abdc209576fdcb6ce0f1f60",
+      "sha256": "c88d6f8254351197ea9f5b365488f1a2cd3db2ce5abdc209576fdcb6ce0f1f60",
+      "adaptedFrom": "packages/dfet_runtime/vitest.headless.config.ts",
+      "adaptedFromSha256": "473a6f6aecc153b534812e44dfcb5127431ba4f46c7edc4ef7dc23b8991b098f",
+      "reason": "Retarget only the Core source root used by optional headless tests to ../core."
+    },
+    {
+      "source": "scripts/dfet/templates/README.md",
+      "target": "README.md",
+      "origin": "curated",
+      "bytes": 10460,
+      "sourceSha256": "d3cf3603bc77e9594941f8a184004de90362c8174cfdba49b0a98fada5c7609d",
+      "sha256": "d3cf3603bc77e9594941f8a184004de90362c8174cfdba49b0a98fada5c7609d",
+      "reason": "Public reproduction instructions and verification boundaries; exact-release evidence is reviewed separately."
+    },
+    {
+      "source": "scripts/dfet/templates/SECURITY.md",
+      "target": "SECURITY.md",
+      "origin": "curated",
+      "bytes": 4558,
+      "sourceSha256": "a4f9c1a0225835f706a99edbcafdc7356c7cdb69651d42991424e20a6c1cacfa",
+      "sha256": "a4f9c1a0225835f706a99edbcafdc7356c7cdb69651d42991424e20a6c1cacfa",
+      "reason": "Explicit DRAFT security boundary and response-gap notice; no response channel is invented."
+    },
+    {
+      "source": "docs/DFET_PROTOCOL.md",
+      "target": "specs/protocol.md",
+      "origin": "exported",
+      "bytes": 22073,
+      "sourceSha256": "91ee8f0b0d747fd5e649268264acbd2b7d25c38716b853905990f914d026f1bb",
+      "sha256": "91ee8f0b0d747fd5e649268264acbd2b7d25c38716b853905990f914d026f1bb"
+    }
+  ],
+  "exclusions": {
+    "defaultForbiddenPrefixes": [
+      ".git/",
+      ".env*",
+      "node_modules/",
+      "dist/",
+      "plans/",
+      "design2/",
+      "packages/dfet_sdk/",
+      "packages/homomuse_sdk/",
+      "packages/homomuse_proxy_server/",
+      "packages/homomuse_owner/",
+      "packages/homomuse_owner_backup/",
+      "packages/homomuse_relay_go/",
+      "backup/",
+      "logs/"
+    ],
+    "omittedInputs": [],
+    "generatedArtifacts": [
+      "dist/",
+      "node_modules/",
+      "verification logs and reports are evidence, not payload"
+    ]
+  },
+  "manualReview": [
+    {
+      "id": "DOC-01",
+      "severity": "P0",
+      "owner": "Documentation owner",
+      "items": [
+        "Derive public protocol text and remove internal markers and inaccessible references"
+      ]
+    },
+    {
+      "id": "ENG-03",
+      "severity": "P0",
+      "owner": "Engineering and security",
+      "items": [
+        "Review and hash-lock sodium and cryptographic Worker asset distribution; optional media adapters are outside L0"
+      ]
+    }
+  ],
+  "verification": {
+    "status": "NOT-RUN",
+    "report": "verification/l0-report.json"
+  },
+  "gateA": "NO-GO"
+}
