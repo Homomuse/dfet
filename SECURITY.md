@@ -1,17 +1,13 @@
 # Security Policy
 
 > Reporting mechanism: GitHub Private Vulnerability Reporting for [Homomuse/dfet](https://github.com/Homomuse/dfet).
-> Current status: **PENDING ACTIVATION**. No active vulnerability-reporting channel is claimed until this status is changed to ACTIVE and the verified reporting link is provided below.
+> Current status: **ACTIVE**. Private vulnerability reporting is enabled, and the external reporter form was verified on 2026-12-21.
 
 ## Reporting a vulnerability
 
-When the reporting status above is ACTIVE:
-
-1. Open the verified private reporting link in this section.
-2. Use GitHub's private report form. Do not open a public issue for an unpatched vulnerability.
+1. Open [Report a vulnerability](https://github.com/Homomuse/dfet/security/advisories/new). GitHub sign-in is required.
+2. Use GitHub's private report form. Submissions are visible only to repository maintainers. Do not open a public issue for an unpatched vulnerability.
 3. Provide a minimal, safe reproduction and the affected version or source commit.
-
-While the status is PENDING ACTIVATION, do not send sensitive material through public issues, pull requests, or other public channels. The repository URL identifies the project but does not imply that private reporting is already active.
 
 Do not include real credentials, production secrets, private user content, or unredacted production logs in a report. Use synthetic reproduction material wherever possible. If sensitive evidence is essential, provide only the minimum necessary through the private report and do not paste it into public issues, pull requests, chat, or test fixtures.
 
